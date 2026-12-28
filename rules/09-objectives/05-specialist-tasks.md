@@ -17,4 +17,4 @@ Optional. Each narrative mission offers two shared tasks, worth **2 VP** to the 
 ## Roles
 ENG Engineer, REC Recon, MED Medic, OBS Observer or Sharpshooter, SUP Heavy Weapons or Support, CMD Command.
 
-> Which roles each mission uses is still a potential sub mission pending playtesting. UK and Russia role assignments are not established yet.
+> Which roles each mission uses is still being playtested. UK and Russia role assignments are not established yet.
