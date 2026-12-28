@@ -1,0 +1,34 @@
+{
+  "id": "sweden-reconnaissance-team",
+  "name": "Reconnaissance Team",
+  "faction": "sweden",
+  "order": 5,
+  "role": "Recon",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 23,
+  "models": 2,
+  "oe": 3,
+  "de": 2,
+  "e": 4,
+  "move": 7,
+  "sprint": 11,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "REC"
+  ],
+  "abilities": [
+    {
+      "name": "Target Identification",
+      "text": "A visible opposing unit in weapon range loses its Light Cover benefit against Swedish normal ranged tests this round."
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

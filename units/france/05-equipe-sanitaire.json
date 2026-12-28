@@ -1,0 +1,48 @@
+{
+  "id": "france-equipe-sanitaire",
+  "name": "Équipe Sanitaire",
+  "faction": "france",
+  "order": 5,
+  "role": "Medic",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 21,
+  "models": 2,
+  "oe": 2,
+  "de": 3,
+  "e": 3,
+  "move": 7,
+  "sprint": 11,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "MED"
+  ],
+  "abilities": [
+    {
+      "name": "Forward Medical Support",
+      "text": "Once per round: may Move before assisting an eligible friendly recipient within 3″; remove 1 Suppression. Broken eligible; core Medic rules apply.",
+      "frequency": "round"
+    },
+    {
+      "name": "Clinical Precision",
+      "text": "Once per round: a natural 6 during Medical Assistance removes 1 extra Suppression, maximum one bonus token per test.",
+      "frequency": "round"
+    },
+    {
+      "name": "Professional Composure",
+      "text": "Once per game: treat one failed medical specialist Interact die as a success.",
+      "frequency": "battle"
+    }
+  ],
+  "sharedAbilities": [
+    "geneva-convention",
+    "medical-team"
+  ],
+  "source": "15 December Medic override"
+}

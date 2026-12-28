@@ -1,0 +1,36 @@
+{
+  "id": "russia-vdv-airborne-detachment",
+  "name": "VDV Airborne Detachment",
+  "faction": "russia",
+  "order": 4,
+  "role": "Infantry",
+  "command": false,
+  "elite": true,
+  "expansion": false,
+  "points": 29,
+  "models": 3,
+  "oe": 4,
+  "de": 3,
+  "e": 4,
+  "move": 7,
+  "sprint": 11,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Stun"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Landing Initiative",
+      "text": "Once per battle, after deployment is revealed but before Round 1, reposition this unit up to 3″ within its own deployment zone. No action or CP.",
+      "frequency": "battle"
+    }
+  ],
+  "sharedAbilities": [
+    "elite-activation"
+  ],
+  "source": "Russia/UK revised unit cards · provisional",
+  "status": "provisional"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "mec-combat-medic",
+  "name": "Combat Medic",
+  "faction": "mec",
+  "order": 6,
+  "role": "Medic",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 24,
+  "models": 2,
+  "oe": 2,
+  "de": 3,
+  "e": 2,
+  "move": 7,
+  "sprint": 11,
+  "weapon": {
+    "class": "Personal",
+    "range": 6
+  },
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "MED"
+  ],
+  "abilities": [
+    {
+      "name": "Sector Aid",
+      "text": "Assistance range 2″ when the recipient is within 3″ of a friendly objective; existing conditions apply."
+    },
+    {
+      "name": "Emergency Stabilisation",
+      "text": "Once per round: remove 1 extra Suppression from an eligible recipient, including Broken.",
+      "frequency": "round"
+    },
+    {
+      "name": "Battlefield Triage",
+      "text": "Once per round: after successful assistance, retain the printed temporary defensive benefit.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "geneva-convention",
+    "medical-team"
+  ],
+  "notes": [
+    "Trial 24 pts; baseline 26. Legacy Standard 6; proposed Personal label."
+  ],
+  "source": "6 December clarified card; later 2.5 rules override conflicting legacy text"
+}

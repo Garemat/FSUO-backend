@@ -1,0 +1,39 @@
+{
+  "id": "usa-sustainment-team",
+  "name": "Sustainment Team",
+  "faction": "usa",
+  "order": 12,
+  "role": "Logistics specialist",
+  "command": false,
+  "elite": false,
+  "expansion": true,
+  "points": 16,
+  "models": 2,
+  "oe": 2,
+  "de": 2,
+  "e": 2,
+  "move": 7,
+  "sprint": 11,
+  "weapon": {
+    "class": "Personal",
+    "range": 6
+  },
+  "ammo": 6,
+  "supply": 6,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 1,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Sustainment Network",
+      "text": "Once per battle, during a successful Resupply action, this unit may restore three eligible game tokens instead of two, spending the appropriate supply stock.",
+      "frequency": "battle",
+      "status": "provisional"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "15 December developer profile · provisional",
+  "status": "provisional"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "usa-82nd-airborne-division-sharpshooter",
+  "name": "82nd Airborne Division (Sharpshooter)",
+  "faction": "usa",
+  "order": 8,
+  "role": "Sharpshooter",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 33,
+  "models": 2,
+  "oe": 4,
+  "de": 2,
+  "e": 2,
+  "move": 6,
+  "sprint": 10,
+  "weapon": {
+    "class": "Ranged",
+    "range": 24
+  },
+  "ammo": 4,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "OBS"
+  ],
+  "abilities": [
+    {
+      "name": "Target Acquisition",
+      "text": "Designate visible opponent within 24 in; eligible USA normal ranged and Close Assault tests +1 die; not reactions/Covering Fire.",
+      "frequency": "round"
+    },
+    {
+      "name": "Precision Shot",
+      "text": "If stationary, reroll one failed attack die.",
+      "frequency": "round"
+    },
+    {
+      "name": "Pinning Fire",
+      "text": "On winning ranged test, target -1 next Rally."
+    },
+    {
+      "name": "Precision Suppression",
+      "text": "Winning normal ranged test adds 1 Suppression; cap applies.",
+      "frequency": "round"
+    },
+    {
+      "name": "Concealed",
+      "text": "Start Concealed: cannot be targeted by normal ranged tests; cannot Secure or contest. Reveal voluntarily or on first ranged test; the token cannot return.",
+      "status": "provisional"
+    },
+    {
+      "name": "Primary Critical",
+      "text": "Primary weapon triggers its critical on a natural 5+. The secondary weapon uses the ordinary natural 6.",
+      "status": "provisional"
+    },
+    {
+      "name": "Secondary Weapon",
+      "text": "Personal 6 in, OE2, 2 uses. Available only when the primary is empty; no primary bonuses apply.",
+      "status": "provisional"
+    }
+  ],
+  "sharedAbilities": [
+    "surprise-activation"
+  ],
+  "source": "6 December clarified card; later 2.5 rules override conflicting legacy text"
+}

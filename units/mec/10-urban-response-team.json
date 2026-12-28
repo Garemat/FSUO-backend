@@ -1,0 +1,39 @@
+{
+  "id": "mec-urban-response-team",
+  "name": "Urban Response Team",
+  "faction": "mec",
+  "order": 10,
+  "role": "Urban specialist",
+  "command": false,
+  "elite": false,
+  "expansion": true,
+  "points": 28,
+  "models": 3,
+  "oe": 5,
+  "de": 2,
+  "e": 3,
+  "move": 6,
+  "sprint": 10,
+  "weapon": {
+    "class": "Personal",
+    "range": 6
+  },
+  "ammo": 6,
+  "grenades": [
+    "Stun"
+  ],
+  "slots": 1,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Disruption",
+      "text": "−1 die on the target’s next Secure test; cannot stack with negative Secure modifiers.",
+      "status": "provisional"
+    }
+  ],
+  "sharedAbilities": [
+    "shock-effect"
+  ],
+  "source": "6 December clarified card; later 2.5 rules override conflicting legacy text",
+  "status": "provisional"
+}

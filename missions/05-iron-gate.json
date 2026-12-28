@@ -1,0 +1,30 @@
+{
+  "id": "iron-gate",
+  "number": 5,
+  "name": "Iron Gate",
+  "subtitle": "Industrial lockdown",
+  "brief": "Security shutters have sealed an industrial quarter. Warning lights flash over warehouses as the last control systems cycle down.",
+  "layout": "vertical",
+  "objectives": {
+    "A": "Security Gate",
+    "B": "Control Room",
+    "C": "Freight Terminal"
+  },
+  "prioritySectors": [
+    "Q1",
+    "Q4"
+  ],
+  "scenarioRule": "The first player to Secure B may remove one suppression level from a friendly unit within 6 inches.",
+  "scenarioRuleStatus": "provisional",
+  "tasks": [
+    {
+      "role": "ENG",
+      "objective": "A"
+    },
+    {
+      "role": "SUP",
+      "objective": "C"
+    }
+  ],
+  "tasksStatus": "provisional"
+}

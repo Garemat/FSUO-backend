@@ -1,0 +1,46 @@
+{
+  "id": "russia-combat-medic-pair",
+  "name": "Combat Medic Pair",
+  "faction": "russia",
+  "order": 8,
+  "role": "Medic",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 21,
+  "models": 2,
+  "oe": 2,
+  "de": 3,
+  "e": 3,
+  "move": 7,
+  "sprint": 11,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Assisted Recovery",
+      "text": "Once per round: one eligible Shaken or Broken friendly recipient within 2″ may reroll one failed Rally die; no free Rally or extra activation.",
+      "frequency": "round"
+    },
+    {
+      "name": "Determined Treatment",
+      "text": "Once per round: if Medical Assistance produces zero successes, reroll one failed die.",
+      "frequency": "round"
+    },
+    {
+      "name": "Resourcefulness",
+      "text": "Once per game: perform normal Medical Assistance for 0 CP; all other restrictions apply.",
+      "frequency": "battle"
+    }
+  ],
+  "sharedAbilities": [
+    "geneva-convention",
+    "medical-team"
+  ],
+  "source": "15 December Medic override"
+}

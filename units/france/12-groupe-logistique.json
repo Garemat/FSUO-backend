@@ -1,0 +1,39 @@
+{
+  "id": "france-groupe-logistique",
+  "name": "Groupe Logistique",
+  "faction": "france",
+  "order": 12,
+  "role": "Logistics specialist",
+  "command": false,
+  "elite": false,
+  "expansion": true,
+  "points": 16,
+  "models": 2,
+  "oe": 2,
+  "de": 2,
+  "e": 2,
+  "move": 7,
+  "sprint": 11,
+  "weapon": {
+    "class": "Personal",
+    "range": 6
+  },
+  "ammo": 6,
+  "supply": 6,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 1,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Flexible Support",
+      "text": "Once per battle, this unit may exchange one available supply token for a reroll on one failed die during a Logistics specialist test.",
+      "frequency": "battle",
+      "status": "provisional"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "15 December developer profile · provisional",
+  "status": "provisional"
+}

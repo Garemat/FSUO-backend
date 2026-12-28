@@ -1,0 +1,7 @@
+{
+  "id": "recover-intelligence",
+  "number": 9,
+  "name": "Recover Intelligence",
+  "vp": 4,
+  "text": "An eligible non-Broken infantry unit at the Central Objective spends 1 CP on Intelligence Recovery. Roll current Effectiveness dice: at least one 4+ retrieves the data. Transmit at round end if the unit remains in play and not Broken. Otherwise retry with another eligible unit in a later round. Track separately for each player."
+}

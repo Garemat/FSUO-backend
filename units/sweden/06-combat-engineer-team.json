@@ -1,0 +1,37 @@
+{
+  "id": "sweden-combat-engineer-team",
+  "name": "Combat Engineer Team",
+  "faction": "sweden",
+  "order": 6,
+  "role": "Engineer",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 23,
+  "models": 2,
+  "oe": 2,
+  "de": 3,
+  "e": 3,
+  "move": 5,
+  "sprint": 9,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "ENG"
+  ],
+  "abilities": [
+    {
+      "name": "Obstacle Specialists",
+      "text": "Mark a terrain piece within 3″; the next Swedish test against it gains +1 die. Universal Engineer rules apply.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "engineer-kit"
+  ],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

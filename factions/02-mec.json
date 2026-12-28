@@ -1,0 +1,32 @@
+{
+  "id": "mec",
+  "name": "MEC",
+  "code": "MEC",
+  "order": 2,
+  "status": "established",
+  "title": "A United Homeland",
+  "quote": "Our future belongs to us.",
+  "identity": "Territorial commitment, resilience and distributed resources.",
+  "history": [
+    "As the Global Stability Initiative expanded, nations across the Middle East became increasingly concerned about their dependence on external institutions.",
+    "Disagreements over energy distribution, economic restrictions and access to essential resources threatened regional independence.",
+    "Former rivals recognised that their survival depended upon cooperation. In 2035, the Middle Eastern Defence Coalition was established, bringing together nations with a shared commitment to regional sovereignty.",
+    "The coalition was not without its internal disagreements. Cultural, political and historical divisions remained, but the growing crisis made cooperation a necessity.",
+    "By 2038, the MEC had become an influential regional partnership, determined to prevent its communities from becoming dependent upon foreign powers.",
+    "Its members do not always agree on the future, but they agree that it must be theirs to determine. For the coalition, independence is not negotiable."
+  ],
+  "armyPassive": {
+    "name": "Distributed Command + Extended Secure",
+    "text": "18 in Order range. Once per battle one eligible MEC unit may Secure within 3 in rather than 1 in; normal rules apply.",
+    "frequency": "battle"
+  },
+  "synergy": {
+    "name": "Terrain Adaptability",
+    "units": [
+      "mec-combat-engineer-team",
+      "mec-veteran-infantry"
+    ],
+    "text": "While Engineer in play, Veteran Infantry ignores terrain movement penalties; impassable remains impassable; no CP.",
+    "status": "provisional"
+  }
+}

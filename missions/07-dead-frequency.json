@@ -1,0 +1,30 @@
+{
+  "id": "dead-frequency",
+  "number": 7,
+  "name": "Dead Frequency",
+  "subtitle": "Radio network outage",
+  "brief": "Three transmission sites are the only hope of restoring the district communications network. Interference fills every channel.",
+  "layout": "horizontal",
+  "objectives": {
+    "A": "Signal Mast",
+    "B": "Radio Exchange",
+    "C": "Backup Transmitter"
+  },
+  "prioritySectors": [
+    "Q1",
+    "Q2"
+  ],
+  "scenarioRule": "Once per round, the controller of the high-priority objective may reroll one failed die during a normal Secure attempt at another objective.",
+  "scenarioRuleStatus": "provisional",
+  "tasks": [
+    {
+      "role": "ENG",
+      "objective": "C"
+    },
+    {
+      "role": "CMD",
+      "objective": "B"
+    }
+  ],
+  "tasksStatus": "provisional"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "south-korea-electronic-warfare-team",
+  "name": "Electronic Warfare Team",
+  "faction": "south-korea",
+  "order": 4,
+  "role": "Electronic warfare",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 25,
+  "models": 2,
+  "oe": 2,
+  "de": 2,
+  "e": 4,
+  "move": 6,
+  "sprint": 10,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Stun"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "EW"
+  ],
+  "abilities": [
+    {
+      "name": "Reaction Blackout",
+      "text": "Once per round visible enemy within 12″ cannot react until end of next activation.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

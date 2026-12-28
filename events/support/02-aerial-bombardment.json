@@ -1,0 +1,7 @@
+{
+  "id": "support-aerial-bombardment",
+  "deck": "support",
+  "number": 2,
+  "name": "Aerial Bombardment",
+  "text": "Abstract event group of up to two randomly drawn in-play cards. D6: 1 no effect; 2–3 add 2 status tokens each; 4–5 add 3 each; 6 as 4–5 and cards cannot spend CP/CO/RP this round. On 2–6 flip a random eligible scenery tile; Dust Cloud until round end (double active dice penalties). Minimum 1D6; no Heavy Fog overlap. Double Dust Cloud dice-pool penalties only; friendly-fire trigger unchanged."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "france-chasseurs-a-pied",
+  "name": "Chasseurs à Pied",
+  "faction": "france",
+  "order": 3,
+  "role": "Infantry",
+  "command": false,
+  "elite": true,
+  "expansion": false,
+  "points": 27,
+  "models": 3,
+  "oe": 4,
+  "de": 3,
+  "e": 4,
+  "move": 7,
+  "sprint": 11,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Frag"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Élan Audacieux",
+      "text": "Once per game, Move then Secure for 1 CP; gain +1 Secure die and ignore the first subsequent attack Suppression.",
+      "frequency": "battle"
+    }
+  ],
+  "sharedAbilities": [
+    "elite-activation"
+  ],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

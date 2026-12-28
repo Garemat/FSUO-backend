@@ -1,0 +1,39 @@
+{
+  "id": "sweden-urban-jagar-team",
+  "name": "Urban Jägar Team",
+  "faction": "sweden",
+  "order": 11,
+  "role": "Urban specialist",
+  "command": false,
+  "elite": false,
+  "expansion": true,
+  "points": 28,
+  "models": 3,
+  "oe": 5,
+  "de": 2,
+  "e": 3,
+  "move": 6,
+  "sprint": 10,
+  "weapon": {
+    "class": "Personal",
+    "range": 6
+  },
+  "ammo": 6,
+  "grenades": [
+    "Stun"
+  ],
+  "slots": 1,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Disorganisation",
+      "text": "No optional dice rerolls during the target’s next activation.",
+      "status": "provisional"
+    }
+  ],
+  "sharedAbilities": [
+    "shock-effect"
+  ],
+  "source": "15 December developer profile · provisional",
+  "status": "provisional"
+}

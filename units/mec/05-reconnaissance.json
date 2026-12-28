@@ -1,0 +1,52 @@
+{
+  "id": "mec-reconnaissance",
+  "name": "Reconnaissance",
+  "faction": "mec",
+  "order": 5,
+  "role": "Recon",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 25,
+  "models": 2,
+  "oe": 3,
+  "de": 2,
+  "e": 3,
+  "move": 7,
+  "sprint": 11,
+  "weapon": {
+    "class": "Focused",
+    "range": 18
+  },
+  "ammo": 6,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "REC"
+  ],
+  "abilities": [
+    {
+      "name": "Aggressive Recon",
+      "text": "+1 die on first normal ranged test each round if moved during activation; +1 die initiating Close Assault.",
+      "frequency": "round"
+    },
+    {
+      "name": "Counter-Suppression",
+      "text": "Ignore extra Suppression from opposing natural Critical 6; normal Suppression applies."
+    },
+    {
+      "name": "Tactical Displacement",
+      "text": "Evasive Reposition 4 in instead of 3; 1 RP; normal restrictions.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "rappel"
+  ],
+  "notes": [
+    "Legacy range retained; trial Focused category is 12 in; allocation unverified."
+  ],
+  "source": "6 December clarified card; later 2.5 rules override conflicting legacy text"
+}

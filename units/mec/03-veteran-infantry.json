@@ -1,0 +1,58 @@
+{
+  "id": "mec-veteran-infantry",
+  "name": "Veteran Infantry",
+  "faction": "mec",
+  "order": 3,
+  "role": "Infantry",
+  "command": false,
+  "elite": true,
+  "expansion": false,
+  "points": 26,
+  "models": 4,
+  "oe": 3,
+  "de": 4,
+  "e": 4,
+  "move": 6,
+  "sprint": 10,
+  "weapon": {
+    "class": "Focused",
+    "range": 12
+  },
+  "ammo": 6,
+  "grenades": [
+    "Stun"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Combat Veterans",
+      "text": "+1 defensive die on Close Assault defense; opposing initiation bonus denied; +1 die when initiating."
+    },
+    {
+      "name": "Defiant Defence",
+      "text": "Within 1 in of MEC-controlled objective, reroll one failed defensive die against normal ranged test.",
+      "frequency": "round"
+    },
+    {
+      "name": "Sector Resolve",
+      "text": "Reroll one failed Rally die.",
+      "frequency": "battle",
+      "status": "provisional"
+    },
+    {
+      "name": "Unwavering Commitment",
+      "text": "Ignore one Cinematic Event Secure dice penalty.",
+      "frequency": "battle",
+      "status": "provisional"
+    }
+  ],
+  "sharedAbilities": [
+    "elite-activation",
+    "rappel"
+  ],
+  "notes": [
+    "Recovered E4 revision; one earlier recap conflicts on OE (4 vs 3). Verify OE before final release."
+  ],
+  "source": "6 December clarified card; later 2.5 rules override conflicting legacy text"
+}

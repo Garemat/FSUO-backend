@@ -1,0 +1,30 @@
+{
+  "id": "south-korea",
+  "name": "South Korea",
+  "code": "KOR",
+  "order": 5,
+  "status": "established",
+  "title": "The Digital Frontier",
+  "quote": "Progress must survive.",
+  "identity": "Technological integration, efficiency and information management.",
+  "history": [
+    "South Korea was among the early beneficiaries of the Global Stability Initiative, providing technological expertise and advanced infrastructure to participating nations.",
+    "However, increasing dependence on interconnected international systems left the country vulnerable when those networks began to fail.",
+    "Manufacturing was disrupted, essential components became scarce and communications systems fragmented.",
+    "South Korea responded by developing independent technological networks and prioritising the preservation of scientific knowledge.",
+    "By 2038, its technological expertise remains one of its most valuable assets, but access to the resources required to sustain it is increasingly uncertain.",
+    "South Korea believes that restoring reliable communications, infrastructure and scientific cooperation will be essential to rebuilding civilisation.",
+    "Its greatest fear is not simply the loss of territory, but the loss of generations of human achievement.",
+    "The future cannot be allowed to disappear."
+  ],
+  "armyPassive": null,
+  "synergy": {
+    "name": "Network Interception",
+    "units": [
+      "south-korea-electronic-warfare-team",
+      "south-korea-drone-reconnaissance-team"
+    ],
+    "text": "Disable one opposing issued Order until following round; stays assigned. Both in play and Steady or Shaken; once per round, no extra CP/CO; not same Order in consecutive rounds.",
+    "status": "provisional"
+  }
+}

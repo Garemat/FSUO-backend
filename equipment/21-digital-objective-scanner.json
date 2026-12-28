@@ -1,0 +1,11 @@
+{
+  "id": "digital-objective-scanner",
+  "name": "Digital Objective Scanner",
+  "order": 21,
+  "points": 5,
+  "text": "Secure distance 2 inches; contest distance unchanged",
+  "status": "provisional",
+  "effects": {
+    "secureDistance": 2
+  }
+}

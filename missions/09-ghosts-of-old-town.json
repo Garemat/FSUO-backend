@@ -1,0 +1,30 @@
+{
+  "id": "ghosts-of-old-town",
+  "number": 9,
+  "name": "Ghosts of Old Town",
+  "subtitle": "Historic district search",
+  "brief": "Narrow streets lead through a deserted historic quarter. Municipal records remain hidden in three surviving landmarks.",
+  "layout": "vertical",
+  "objectives": {
+    "A": "Archive House",
+    "B": "Clock Tower",
+    "C": "Old Courthouse"
+  },
+  "prioritySectors": [
+    "Q1",
+    "Q3"
+  ],
+  "scenarioRule": "Once per round, a unit inside a building within 1 inch of an objective gains +1 die on its first Rally test.",
+  "scenarioRuleStatus": "provisional",
+  "tasks": [
+    {
+      "role": "REC",
+      "objective": "A"
+    },
+    {
+      "role": "OBS",
+      "objective": "B"
+    }
+  ],
+  "tasksStatus": "provisional"
+}

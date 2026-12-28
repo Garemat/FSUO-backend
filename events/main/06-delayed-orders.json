@@ -1,0 +1,7 @@
+{
+  "id": "main-delayed-orders",
+  "deck": "main",
+  "number": 6,
+  "name": "Delayed Orders",
+  "text": "Both players receive one fewer CO this round. Previously issued Orders remain unaffected."
+}

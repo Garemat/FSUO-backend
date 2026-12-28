@@ -1,0 +1,30 @@
+{
+  "id": "crossroads-of-ash",
+  "number": 11,
+  "name": "Crossroads of Ash",
+  "subtitle": "Transport interchange",
+  "brief": "A collapsed interchange divides the neighbourhood into isolated pockets. Burned-out vehicles block the former traffic lanes.",
+  "layout": "diagonal-sw-ne",
+  "objectives": {
+    "A": "Northern Approach",
+    "B": "Traffic Hub",
+    "C": "Southern Exit"
+  },
+  "prioritySectors": [
+    "Q1",
+    "Q4"
+  ],
+  "scenarioRule": "Before deployment, place three rubble areas at least 2 inches from objectives; they count as difficult terrain.",
+  "scenarioRuleStatus": "provisional",
+  "tasks": [
+    {
+      "role": "REC",
+      "objective": "B"
+    },
+    {
+      "role": "SUP",
+      "objective": "C"
+    }
+  ],
+  "tasksStatus": "provisional"
+}

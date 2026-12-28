@@ -1,0 +1,36 @@
+{
+  "id": "united-kingdom-16-air-assault-command-cell",
+  "name": "16 Air Assault Command Cell",
+  "faction": "united-kingdom",
+  "order": 1,
+  "role": "Command",
+  "command": true,
+  "elite": false,
+  "expansion": false,
+  "points": 22,
+  "models": 2,
+  "oe": 3,
+  "de": 3,
+  "e": 3,
+  "move": 5,
+  "sprint": 9,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Clear Orders",
+      "text": "Once per round, an eligible British ally within 12″ may reroll one failed die on a technical Interact test. Does not grant a free action.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "command-presence"
+  ],
+  "source": "Russia/UK revised unit cards · provisional",
+  "status": "provisional"
+}

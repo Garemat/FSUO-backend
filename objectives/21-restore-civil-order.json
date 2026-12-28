@@ -1,0 +1,8 @@
+{
+  "id": "restore-civil-order",
+  "number": 21,
+  "name": "Restore Civil Order",
+  "vp": 6,
+  "text": "Complete Civic Restoration at two different friendly-controlled primary objectives. Each test costs 1 CP, uses current E dice and succeeds on at least one natural 4+. Any eligible unit may attempt once per activation, using normal Interact eligibility and distance. This is a card-specific Interact test, not Secure or a tertiary task. No Combined Secure or primary Progress. Score immediately after both tests.",
+  "status": "provisional"
+}

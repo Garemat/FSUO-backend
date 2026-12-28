@@ -1,0 +1,8 @@
+{
+  "id": "field-engineering",
+  "number": 8,
+  "name": "Field Engineering",
+  "vp": 6,
+  "text": "Establish, Improve and Hold: build a barricade within 3 inches of an opposing-controlled or contested primary objective; on a later activation complete existing Improve action within 3 inches of same objective. At that round end Engineer Team must remain in play, not Broken and within 3 inches. Use master Improve options and restrictions. Same action cannot fulfil Sabotage or specialist mission. Redraw if no Engineer fielded.",
+  "redrawIf": "No Engineer fielded."
+}

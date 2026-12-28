@@ -1,0 +1,37 @@
+{
+  "id": "sweden-command-element",
+  "name": "Command Element",
+  "faction": "sweden",
+  "order": 1,
+  "role": "Command",
+  "command": true,
+  "elite": false,
+  "expansion": false,
+  "points": 23,
+  "models": 2,
+  "oe": 2,
+  "de": 3,
+  "e": 3,
+  "move": 6,
+  "sprint": 10,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "CMD"
+  ],
+  "abilities": [
+    {
+      "name": "Disrupted Communications",
+      "text": "A visible opposing unit within 18″ cannot receive an Order until its next activation ends.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "command-presence"
+  ],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

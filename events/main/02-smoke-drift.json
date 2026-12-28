@@ -1,0 +1,7 @@
+{
+  "id": "main-smoke-drift",
+  "deck": "main",
+  "number": 2,
+  "name": "Smoke Drift",
+  "text": "Smoke tokens created this round remain until the end of the following round. Duration bonuses cannot stack. Existing smoke rules unchanged."
+}

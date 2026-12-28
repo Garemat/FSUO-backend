@@ -1,0 +1,30 @@
+{
+  "id": "blackout",
+  "number": 1,
+  "name": "Blackout",
+  "subtitle": "Power grid collapse",
+  "brief": "A city district goes dark as emergency generators fail. Rival patrols search for the last working nodes in the electrical network.",
+  "layout": "horizontal",
+  "objectives": {
+    "A": "Substation",
+    "B": "Relay Junction",
+    "C": "Generator House"
+  },
+  "prioritySectors": [
+    "Q1",
+    "Q4"
+  ],
+  "scenarioRule": "Once per game, the controller of B may give one friendly Secure attempt at A or C +1 die.",
+  "scenarioRuleStatus": "provisional",
+  "tasks": [
+    {
+      "role": "ENG",
+      "objective": "A"
+    },
+    {
+      "role": "REC",
+      "objective": "B"
+    }
+  ],
+  "tasksStatus": "provisional"
+}

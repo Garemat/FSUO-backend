@@ -1,0 +1,30 @@
+{
+  "id": "steel-rain-aftermath",
+  "number": 13,
+  "name": "Steel Rain Aftermath",
+  "subtitle": "Ruined rail depot",
+  "brief": "A freight yard lies beneath dust and scattered cargo. Railway buildings are still standing among the wrecked carriages.",
+  "layout": "horizontal",
+  "objectives": {
+    "A": "Signal Cabin",
+    "B": "Freight Platform",
+    "C": "Maintenance Shed"
+  },
+  "prioritySectors": [
+    "Q1",
+    "Q3"
+  ],
+  "scenarioRule": "Each player places one additional light-cover obstacle in a different quadrant before deployment.",
+  "scenarioRuleStatus": "provisional",
+  "tasks": [
+    {
+      "role": "ENG",
+      "objective": "A"
+    },
+    {
+      "role": "MED",
+      "objective": "C"
+    }
+  ],
+  "tasksStatus": "provisional"
+}

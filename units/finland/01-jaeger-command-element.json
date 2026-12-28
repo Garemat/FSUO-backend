@@ -1,0 +1,36 @@
+{
+  "id": "finland-jaeger-command-element",
+  "name": "Jaeger Command Element",
+  "faction": "finland",
+  "order": 1,
+  "role": "Command",
+  "command": true,
+  "elite": false,
+  "expansion": false,
+  "points": 22,
+  "models": 2,
+  "oe": 3,
+  "de": 3,
+  "e": 3,
+  "move": 6,
+  "sprint": 10,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "CMD"
+  ],
+  "abilities": [
+    {
+      "name": "Disruptive Command",
+      "text": "Opposing units within 3″ roll one fewer Secure die (minimum 1), while the Command Element remains."
+    }
+  ],
+  "sharedAbilities": [
+    "command-presence"
+  ],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

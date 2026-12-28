@@ -1,0 +1,34 @@
+{
+  "id": "usa",
+  "name": "USA",
+  "code": "USA",
+  "order": 1,
+  "status": "established",
+  "title": "The Architect of the Fracture",
+  "quote": "We built the order. Now we must live with its consequences.",
+  "identity": "Initiative, momentum and logistical strength.",
+  "history": [
+    "In 2031, the United States introduced the Global Stability Initiative, an ambitious international programme intended to prevent economic collapse and protect essential infrastructure.",
+    "Initially welcomed by much of the international community, the initiative gradually became a source of resentment as participating nations found themselves increasingly dependent on American-controlled institutions.",
+    "By 2035, international resistance had grown beyond Washington's ability to contain it.",
+    "Longstanding allies withdrew their support, rival partnerships emerged and the international system began to collapse.",
+    "America had helped create the very crisis it had intended to prevent.",
+    "By 2038, the United States remains divided over its responsibilities. Some believe the former international order must be restored. Others recognise that the world will never accept the same system again.",
+    "Its presence across the fractured world is driven by a mixture of responsibility, national interest and an unwillingness to accept failure.",
+    "Can America repair a world it helped break?"
+  ],
+  "armyPassive": {
+    "name": "Drone Reconnaissance Support",
+    "text": "Once per battle, at the start of a chosen round, all USA units gain +1 die on normal ranged tests until round end; 0 CP/CO.",
+    "frequency": "battle"
+  },
+  "synergy": {
+    "name": "Forward Observer",
+    "units": [
+      "usa-2nd-cavalry-regiment",
+      "usa-3rd-infantry-division-mortar"
+    ],
+    "text": "Designated marker ignores intervening scenery; existing resolution; maximum three uses per battle, each consumes existing ammo. No extra activation.",
+    "status": "provisional"
+  }
+}

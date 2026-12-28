@@ -1,0 +1,33 @@
+{
+  "id": "sweden-mechanised-rifle-section",
+  "name": "Mechanised Rifle Section",
+  "faction": "sweden",
+  "order": 2,
+  "role": "Infantry",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 25,
+  "models": 4,
+  "oe": 3,
+  "de": 3,
+  "e": 3,
+  "move": 6,
+  "sprint": 10,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Frag"
+  ],
+  "slots": 1,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Suppressing Volley",
+      "text": "Winning a normal ranged test adds one Suppression.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

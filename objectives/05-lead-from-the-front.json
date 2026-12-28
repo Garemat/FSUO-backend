@@ -1,0 +1,8 @@
+{
+  "id": "lead-from-the-front",
+  "number": 5,
+  "name": "Lead from the Front",
+  "vp": 4,
+  "text": "Six different friendly miniature units must successfully receive and activate Orders. Each counts once. Redraw if fewer than six eligible units in starting roster.",
+  "redrawIf": "Fewer than six eligible units in starting roster."
+}

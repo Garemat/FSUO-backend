@@ -1,0 +1,30 @@
+{
+  "id": "final-broadcast",
+  "number": 15,
+  "name": "Final Broadcast",
+  "subtitle": "Emergency transmission",
+  "brief": "The last emergency transmitter is still broadcasting. Three facilities must be secured before the signal disappears.",
+  "layout": "vertical",
+  "objectives": {
+    "A": "Studio Building",
+    "B": "Transmission Hub",
+    "C": "Antenna Station"
+  },
+  "prioritySectors": [
+    "Q1",
+    "Q4"
+  ],
+  "scenarioRule": "At the end of Round 6, the controller of the high-priority objective gains 1 additional VP.",
+  "scenarioRuleStatus": "provisional",
+  "tasks": [
+    {
+      "role": "CMD",
+      "objective": "B"
+    },
+    {
+      "role": "OBS",
+      "objective": "C"
+    }
+  ],
+  "tasksStatus": "provisional"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "russia-weapons-support-section",
+  "name": "Weapons Support Section",
+  "faction": "russia",
+  "order": 9,
+  "role": "Heavy support",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 28,
+  "models": 2,
+  "oe": 3,
+  "de": 3,
+  "e": 2,
+  "move": 5,
+  "sprint": 9,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Frag"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Sustained Pressure",
+      "text": "Once per round, after winning a normal ranged attack against a Shaken enemy, add +1 Suppression. Do not stack with Converging Pressure.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Russia/UK revised unit cards · provisional",
+  "status": "provisional"
+}

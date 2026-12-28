@@ -1,0 +1,10 @@
+{
+  "id": "main-heavy-fog",
+  "deck": "main",
+  "number": 27,
+  "name": "Heavy Fog",
+  "text": "Apply the existing approved Heavy Fog rule (folio 115). Secure tests: -1 die; minimum 1 D6. Cannot coexist with Dust Cloud. Retain all other approved effects and duration. This is a reference face, not a new weather rule.",
+  "excludes": [
+    "main-dust-cloud"
+  ]
+}

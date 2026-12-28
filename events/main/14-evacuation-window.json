@@ -1,0 +1,7 @@
+{
+  "id": "main-evacuation-window",
+  "deck": "main",
+  "number": 14,
+  "name": "Evacuation Window",
+  "text": "All eligible miniature units receive +2 inches to printed Move and Sprint values this round. Pinned and Broken restrictions remain."
+}

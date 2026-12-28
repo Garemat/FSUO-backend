@@ -1,0 +1,7 @@
+{
+  "id": "support-command-override",
+  "deck": "support",
+  "number": 5,
+  "name": "Command Override",
+  "text": "Draw two Cinematic Event cards, choose one to resolve immediately and discard the other. Permitted in Rounds 4-6, overriding the normal Main Event window. Apply the selected card's other printed conditions and duration."
+}

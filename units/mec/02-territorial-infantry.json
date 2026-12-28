@@ -1,0 +1,43 @@
+{
+  "id": "mec-territorial-infantry",
+  "name": "Territorial Infantry",
+  "faction": "mec",
+  "order": 2,
+  "role": "Infantry",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 23,
+  "models": 4,
+  "oe": 3,
+  "de": 3,
+  "e": 3,
+  "move": 6,
+  "sprint": 10,
+  "weapon": {
+    "class": "Standard Issue",
+    "range": 12
+  },
+  "ammo": 6,
+  "grenades": [
+    "Frag"
+  ],
+  "slots": 1,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Hold the Sector",
+      "text": "+1 die on Secure at any objective."
+    },
+    {
+      "name": "Defensive Vigilance",
+      "text": "One legal Weapons Free reaction for 0 RP; spend ammo.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [],
+  "notes": [
+    "Legacy category retained pending revised label."
+  ],
+  "source": "6 December clarified card; later 2.5 rules override conflicting legacy text"
+}

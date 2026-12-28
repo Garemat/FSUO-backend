@@ -1,0 +1,46 @@
+{
+  "id": "usa-3rd-infantry-division-mortar",
+  "name": "3rd Infantry Division (Mortar)",
+  "faction": "usa",
+  "order": 9,
+  "role": "Mortar",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 29,
+  "models": 2,
+  "oe": 2,
+  "de": 2,
+  "e": 2,
+  "move": 6,
+  "sprint": 10,
+  "weapon": {
+    "class": "Mortar",
+    "range": 18
+  },
+  "ammo": 3,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "SUP"
+  ],
+  "abilities": [
+    {
+      "name": "Mortar Fire",
+      "text": "Use Section 11 special 1D6 tabletop resolution (not OE); no ranged critical.",
+      "frequency": "round"
+    },
+    {
+      "name": "Secondary Weapon",
+      "text": "Personal 6, OE2, 2 uses; ordinary natural 6. Available after primary uses are exhausted; no primary bonuses.",
+      "status": "provisional"
+    }
+  ],
+  "sharedAbilities": [],
+  "notes": [
+    "OE2 is secondary; primary retains separate game procedure."
+  ],
+  "source": "6 December clarified card; later 2.5 rules override conflicting legacy text"
+}

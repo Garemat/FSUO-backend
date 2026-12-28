@@ -1,0 +1,36 @@
+{
+  "id": "finland-jaeger-heavy-weapons-team",
+  "name": "Jaeger Heavy Weapons Team",
+  "faction": "finland",
+  "order": 8,
+  "role": "Heavy support",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 29,
+  "models": 2,
+  "oe": 3,
+  "de": 3,
+  "e": 2,
+  "move": 6,
+  "sprint": 9,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "SUP"
+  ],
+  "abilities": [
+    {
+      "name": "Coordinated Support",
+      "text": "While Steady, grant another Finnish unit within 6″ +1 die on a normal ranged test.",
+      "frequency": "round",
+      "status": "provisional"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

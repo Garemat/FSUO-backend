@@ -1,0 +1,32 @@
+{
+  "id": "finland-reserve-rifle-section",
+  "name": "Reserve Rifle Section",
+  "faction": "finland",
+  "order": 4,
+  "role": "Infantry",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 22,
+  "models": 4,
+  "oe": 3,
+  "de": 4,
+  "e": 3,
+  "move": 6,
+  "sprint": 10,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Frag"
+  ],
+  "slots": 1,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Drilled Volley",
+      "text": "+1 die on a normal ranged test against a target within 6″."
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

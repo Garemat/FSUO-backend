@@ -1,0 +1,9 @@
+{
+  "id": "field-hospital",
+  "number": 20,
+  "name": "Field Hospital",
+  "vp": 4,
+  "text": "Remove six Suppression tokens through Medical Assistance across at least three different friendly miniature units. Score immediately. Redraw if no Medical unit.",
+  "redrawIf": "No Medical unit.",
+  "status": "provisional"
+}

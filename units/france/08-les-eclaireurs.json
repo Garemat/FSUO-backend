@@ -1,0 +1,34 @@
+{
+  "id": "france-les-eclaireurs",
+  "name": "Les Éclaireurs",
+  "faction": "france",
+  "order": 8,
+  "role": "Recon",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 24,
+  "models": 2,
+  "oe": 3,
+  "de": 2,
+  "e": 4,
+  "move": 6,
+  "sprint": 9,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "REC"
+  ],
+  "abilities": [
+    {
+      "name": "Les Yeux de l’Armée",
+      "text": "After a normal Move, identify an objective within 6″; the next French Secure attempt there gains +1 die."
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

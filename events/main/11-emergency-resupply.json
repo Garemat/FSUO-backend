@@ -1,0 +1,7 @@
+{
+  "id": "main-emergency-resupply",
+  "deck": "main",
+  "number": 11,
+  "name": "Emergency Resupply",
+  "text": "Each player may restore up to two spent eligible ammunition tokens to one unit, up to its starting allowance."
+}

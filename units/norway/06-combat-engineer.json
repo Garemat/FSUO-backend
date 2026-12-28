@@ -1,0 +1,37 @@
+{
+  "id": "norway-combat-engineer",
+  "name": "Combat Engineer",
+  "faction": "norway",
+  "order": 6,
+  "role": "Engineer",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 22,
+  "models": 2,
+  "oe": 2,
+  "de": 3,
+  "e": 3,
+  "move": 5,
+  "sprint": 9,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "ENG"
+  ],
+  "abilities": [
+    {
+      "name": "Local Works",
+      "text": "Once per round reroll one failed technical interaction die.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "engineer-kit"
+  ],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

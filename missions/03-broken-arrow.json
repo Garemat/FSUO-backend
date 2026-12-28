@@ -1,0 +1,30 @@
+{
+  "id": "broken-arrow",
+  "number": 3,
+  "name": "Broken Arrow",
+  "subtitle": "Aircraft wreck recovery",
+  "brief": "A reconnaissance aircraft has fallen across a ruined housing block. Its scattered records are now the focus of a frantic recovery effort.",
+  "layout": "diagonal-nw-se",
+  "objectives": {
+    "A": "Cockpit",
+    "B": "Data Module",
+    "C": "Comms Wreck"
+  },
+  "prioritySectors": [
+    "Q1",
+    "Q4"
+  ],
+  "scenarioRule": "The first successful Secure of B awards its controller 1 bonus VP, once per mission.",
+  "scenarioRuleStatus": "provisional",
+  "tasks": [
+    {
+      "role": "REC",
+      "objective": "B"
+    },
+    {
+      "role": "MED",
+      "objective": "A"
+    }
+  ],
+  "tasksStatus": "provisional"
+}

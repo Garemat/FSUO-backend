@@ -1,0 +1,36 @@
+{
+  "id": "russia-battalion-command-group",
+  "name": "Battalion Command Group",
+  "faction": "russia",
+  "order": 1,
+  "role": "Command",
+  "command": true,
+  "elite": false,
+  "expansion": false,
+  "points": 22,
+  "models": 2,
+  "oe": 3,
+  "de": 3,
+  "e": 3,
+  "move": 5,
+  "sprint": 9,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Field Relay",
+      "text": "Once per round, one eligible Shaken Russian ally within 12″ gains +1 die on its next Rally. Cannot stack with another passive.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "command-presence"
+  ],
+  "source": "Russia/UK revised unit cards · provisional",
+  "status": "provisional"
+}

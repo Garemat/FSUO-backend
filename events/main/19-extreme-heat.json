@@ -1,0 +1,7 @@
+{
+  "id": "main-extreme-heat",
+  "deck": "main",
+  "number": 19,
+  "name": "Extreme Heat",
+  "text": "Each player loses 1 available CP. If drawn before allocation, reduce fresh CP by 1 instead. Minimum 0 CP; CO and RP unchanged."
+}

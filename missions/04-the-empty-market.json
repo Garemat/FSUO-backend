@@ -1,0 +1,30 @@
+{
+  "id": "the-empty-market",
+  "number": 4,
+  "name": "The Empty Market",
+  "subtitle": "Deserted trading district",
+  "brief": "The market is silent. Canvas awnings flap above abandoned stalls, and three entrances lead into a maze of vacant shops.",
+  "layout": "horizontal",
+  "objectives": {
+    "A": "Market Entrance",
+    "B": "Trading Hall",
+    "C": "Loading Yard"
+  },
+  "prioritySectors": [
+    "Q2",
+    "Q3"
+  ],
+  "scenarioRule": "Place two stall obstacles as difficult terrain before deployment; each must be at least 2 inches from an objective.",
+  "scenarioRuleStatus": "provisional",
+  "tasks": [
+    {
+      "role": "REC",
+      "objective": "B"
+    },
+    {
+      "role": "OBS",
+      "objective": "C"
+    }
+  ],
+  "tasksStatus": "provisional"
+}

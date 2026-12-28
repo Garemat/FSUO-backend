@@ -1,0 +1,7 @@
+{
+  "id": "main-cleared-streets",
+  "deck": "main",
+  "number": 4,
+  "name": "Cleared Streets",
+  "text": "Each player gains +1 die on the first Secure test this round at an unclaimed objective. Replaces Open Streets."
+}

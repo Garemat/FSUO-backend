@@ -1,0 +1,30 @@
+{
+  "id": "the-city-must-hold",
+  "number": 16,
+  "name": "The City Must Hold",
+  "subtitle": "District evacuation",
+  "brief": "The final evacuation route is closing. Three remaining civic checkpoints determine whether the district can be secured.",
+  "layout": "diagonal-sw-ne",
+  "objectives": {
+    "A": "Command Post",
+    "B": "Evacuation Route",
+    "C": "Final Checkpoint"
+  },
+  "prioritySectors": [
+    "Q1",
+    "Q2"
+  ],
+  "scenarioRule": "At the end of Round 6, a player controlling objectives in at least two different quadrants gains 1 bonus VP; if no objectives occupy different quadrants, this bonus is unavailable.",
+  "scenarioRuleStatus": "provisional",
+  "tasks": [
+    {
+      "role": "MED",
+      "objective": "B"
+    },
+    {
+      "role": "SUP",
+      "objective": "C"
+    }
+  ],
+  "tasksStatus": "provisional"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "supply-chain",
+  "number": 19,
+  "name": "Supply Chain",
+  "vp": 4,
+  "text": "Restore at least six eligible resource tokens through Logistics Resupply across at least three different friendly recipients. Count only tokens actually restored; exclude events and unrelated equipment. Score immediately. Redraw if no Logistics unit.",
+  "redrawIf": "No Logistics unit.",
+  "status": "provisional"
+}

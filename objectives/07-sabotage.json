@@ -1,0 +1,8 @@
+{
+  "id": "sabotage",
+  "number": 7,
+  "name": "Sabotage",
+  "vp": 6,
+  "text": "Engineer Team directly contributes to opposing Heavy Weapons Support becoming Broken or eliminated, OR removes an opposing deployed barricade or eligible destructible fortification. Either route awards 6 VP once; no stacking. Redraw if neither qualifying target is fielded.",
+  "redrawIf": "Neither qualifying target is fielded."
+}

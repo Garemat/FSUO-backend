@@ -1,0 +1,8 @@
+{
+  "id": "satellite-communications-terminal",
+  "name": "Satellite Communications Terminal",
+  "order": 11,
+  "points": 6,
+  "text": "Carry over one unused CO",
+  "status": "provisional"
+}

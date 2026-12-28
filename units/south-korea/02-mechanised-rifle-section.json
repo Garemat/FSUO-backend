@@ -1,0 +1,33 @@
+{
+  "id": "south-korea-mechanised-rifle-section",
+  "name": "Mechanised Rifle Section",
+  "faction": "south-korea",
+  "order": 2,
+  "role": "Infantry",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 24,
+  "models": 4,
+  "oe": 3,
+  "de": 3,
+  "e": 4,
+  "move": 6,
+  "sprint": 10,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Frag"
+  ],
+  "slots": 1,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Suppressing Volley",
+      "text": "Declare before normal attack; win adds 1 Suppression, once per round.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

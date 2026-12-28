@@ -1,0 +1,30 @@
+{
+  "id": "finland",
+  "name": "Finland",
+  "code": "FIN",
+  "order": 6,
+  "status": "established",
+  "title": "The Spirit of Sisu",
+  "quote": "We endure what others believe impossible.",
+  "identity": "Determination, resourcefulness and resilience.",
+  "history": [
+    "Finland approached the Global Stability Initiative cautiously, concerned that international dependency could compromise its national independence.",
+    "As diplomatic relations deteriorated, Finland invested heavily in civil preparedness, domestic resilience and the protection of essential services.",
+    "When The Fracture finally arrived, Finnish communities were among those prepared to endure prolonged uncertainty.",
+    "Nevertheless, shortages, political isolation and environmental pressures placed enormous demands upon the nation.",
+    "The Finnish concept of Sisu — determination in the face of adversity — became a defining principle of national identity.",
+    "By 2038, Finland remains determined to preserve its independence while cooperating with those who respect its sovereignty.",
+    "Its people have accepted that recovery may take decades rather than years.",
+    "Finland will endure, regardless of how long the darkness lasts."
+  ],
+  "armyPassive": null,
+  "synergy": {
+    "name": "Shared Burden",
+    "units": [
+      "finland-jaeger-infantry",
+      "finland-reserve-rifle-section"
+    ],
+    "text": "End of round transfer up to two Suppression between linked units; once per round; both in play, neither Broken, recipient cannot become Broken; no tokens removed or CP/CO.",
+    "status": "provisional"
+  }
+}

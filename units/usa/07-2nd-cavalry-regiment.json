@@ -1,0 +1,53 @@
+{
+  "id": "usa-2nd-cavalry-regiment",
+  "name": "2nd Cavalry Regiment",
+  "faction": "usa",
+  "order": 7,
+  "role": "Recon",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 25,
+  "models": 2,
+  "oe": 3,
+  "de": 2,
+  "e": 4,
+  "move": 7,
+  "sprint": 11,
+  "weapon": {
+    "class": "Focused",
+    "range": 18
+  },
+  "ammo": 6,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "REC",
+    "OBS"
+  ],
+  "abilities": [
+    {
+      "name": "Observation",
+      "text": "Friendly Secure +1 die if this unit has LOS to objective.",
+      "frequency": "round"
+    },
+    {
+      "name": "Concealed Observation",
+      "text": "While stationary in cover, ignore first Suppression from normal ranged test."
+    },
+    {
+      "name": "Forward Observation",
+      "text": "Designate visible opponent within 18 in; next friendly normal ranged test against it +1 die.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "rappel"
+  ],
+  "notes": [
+    "Legacy range retained; trial Focused category is 12 in; allocation unverified."
+  ],
+  "source": "6 December clarified card; later 2.5 rules override conflicting legacy text"
+}

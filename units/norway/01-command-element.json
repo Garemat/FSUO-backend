@@ -1,0 +1,36 @@
+{
+  "id": "norway-command-element",
+  "name": "Command Element",
+  "faction": "norway",
+  "order": 1,
+  "role": "Command",
+  "command": true,
+  "elite": false,
+  "expansion": false,
+  "points": 22,
+  "models": 2,
+  "oe": 3,
+  "de": 3,
+  "e": 3,
+  "move": 6,
+  "sprint": 10,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "CMD"
+  ],
+  "abilities": [
+    {
+      "name": "Decentralised Leadership",
+      "text": "Orders to eligible Norwegian units anywhere."
+    }
+  ],
+  "sharedAbilities": [
+    "command-presence"
+  ],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

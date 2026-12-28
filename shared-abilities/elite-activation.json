@@ -1,0 +1,6 @@
+{
+  "id": "elite-activation",
+  "name": "Elite",
+  "text": "Once per round, one eligible Elite unit in your force may spend up to 3 CP, or 2 CP + 1 CO, during its activation. No additional resources are generated; all costs come from the shared pools.",
+  "frequency": "round"
+}

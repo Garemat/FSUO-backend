@@ -1,0 +1,11 @@
+{
+  "id": "tactical-radio",
+  "name": "Tactical Radio",
+  "order": 10,
+  "points": 4,
+  "text": "Store three different Orders instead of two",
+  "status": "provisional",
+  "effects": {
+    "storedOrders": 1
+  }
+}

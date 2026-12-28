@@ -1,0 +1,31 @@
+{
+  "id": "united-kingdom",
+  "name": "United Kingdom",
+  "code": "UK",
+  "order": 8,
+  "status": "provisional",
+  "title": "A Fractured Crown",
+  "quote": "Duty remains when promises fail.",
+  "identity": "Discipline, coordination and dependable support.",
+  "history": [
+    "The United Kingdom was one of the earliest and strongest supporters of the Global Stability Initiative.",
+    "Its longstanding relationship with the United States placed Britain at the centre of the emerging international framework.",
+    "As opposition intensified, Britain attempted to act as an intermediary between Washington and increasingly reluctant European partners.",
+    "Those efforts ultimately failed.",
+    "When The Fracture arrived, Britain found itself caught between historical loyalties, European interests and growing domestic pressures.",
+    "By 2038, the United Kingdom remains committed to maintaining its international relationships, although many of its former agreements exist only on paper.",
+    "Its involvement in international recovery programmes reflects both a sense of responsibility and a desire to retain influence in an uncertain world.",
+    "Britain must now determine whether its traditional partnerships remain an asset or have become a burden.",
+    "The institutions endure, even as the world around them changes."
+  ],
+  "armyPassive": null,
+  "synergy": {
+    "name": "Operational Readiness",
+    "units": [
+      "united-kingdom-pathfinder-platoon-team",
+      "united-kingdom-royal-logistic-corps-support-pair"
+    ],
+    "text": "Spend one Supply for Pathfinder Secure or mission Interact at 0 CP. Once per round; both in play and Steady or Shaken, within 6 inches and LOS; normal tests, no extra activation.",
+    "status": "provisional"
+  }
+}

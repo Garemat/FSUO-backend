@@ -1,0 +1,34 @@
+{
+  "id": "sweden-jagar-section",
+  "name": "Jägar Section",
+  "faction": "sweden",
+  "order": 3,
+  "role": "Infantry",
+  "command": false,
+  "elite": true,
+  "expansion": false,
+  "points": 27,
+  "models": 3,
+  "oe": 4,
+  "de": 3,
+  "e": 4,
+  "move": 7,
+  "sprint": 11,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Stun"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Aggressive Infiltration",
+      "text": "After a normal Move, an opposing unit within 3″ rolls one fewer die on its next Secure test."
+    }
+  ],
+  "sharedAbilities": [
+    "elite-activation"
+  ],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

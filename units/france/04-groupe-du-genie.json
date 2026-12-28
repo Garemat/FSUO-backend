@@ -1,0 +1,36 @@
+{
+  "id": "france-groupe-du-genie",
+  "name": "Groupe du Génie",
+  "faction": "france",
+  "order": 4,
+  "role": "Engineer",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 22,
+  "models": 2,
+  "oe": 2,
+  "de": 3,
+  "e": 3,
+  "move": 5,
+  "sprint": 9,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Stun"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "ENG"
+  ],
+  "abilities": [
+    {
+      "name": "Technical Expertise",
+      "text": "+1 die on technical tests; may reposition a barricade up to 5″ rather than 3″. Use core Engineer rules."
+    }
+  ],
+  "sharedAbilities": [
+    "engineer-kit"
+  ],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

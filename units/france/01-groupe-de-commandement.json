@@ -1,0 +1,37 @@
+{
+  "id": "france-groupe-de-commandement",
+  "name": "Groupe de Commandement",
+  "faction": "france",
+  "order": 1,
+  "role": "Command",
+  "command": true,
+  "elite": false,
+  "expansion": false,
+  "points": 24,
+  "models": 2,
+  "oe": 3,
+  "de": 3,
+  "e": 3,
+  "move": 6,
+  "sprint": 10,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "CMD"
+  ],
+  "abilities": [
+    {
+      "name": "Commander’s Resolve",
+      "text": "Once per round, one French ally within 12″ may ignore the Shaken −1 die penalty on one test. Command Order range: 6″.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "command-presence"
+  ],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

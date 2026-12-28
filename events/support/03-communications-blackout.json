@@ -1,0 +1,7 @@
+{
+  "id": "support-communications-blackout",
+  "deck": "support",
+  "number": 3,
+  "name": "Communications Blackout",
+  "text": "Remove one available opposing CO for this round only. No additional resource cost. Effect expires at round end."
+}

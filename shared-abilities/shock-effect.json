@@ -1,0 +1,7 @@
+{
+  "id": "shock-effect",
+  "name": "Shock Effect",
+  "text": "After a successful ranged attack, this unit may apply its printed Shock Effect to the target at no extra CP cost. A target may carry only one Shock Effect token. Unused effects expire at the end of the target’s next activation. Causes no additional damage or automatic Suppression.",
+  "frequency": "round",
+  "status": "provisional"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "norway",
+  "name": "Norway",
+  "code": "NOR",
+  "order": 4,
+  "status": "established",
+  "title": "Guardians of the North",
+  "quote": "The North will endure.",
+  "identity": "Self-reliance, endurance and independent initiative.",
+  "history": [
+    "Norway's energy resources became increasingly important as international shortages intensified. Under the Global Stability Initiative, pressure mounted for Norwegian resources to be placed under broader international management.",
+    "Concerned about losing control of its national infrastructure, Norway gradually withdrew from several major agreements.",
+    "The resulting diplomatic isolation forced the nation to develop increasingly independent systems of supply and civil protection.",
+    "Communities accustomed to geographical isolation and severe environmental conditions became central to Norway's national resilience.",
+    "By 2038, Norway remains committed to protecting its independence while supporting carefully selected international partnerships.",
+    "It has learned that promises made in distant capitals cannot always be relied upon.",
+    "Survival demands preparation, independence and endurance."
+  ],
+  "armyPassive": null,
+  "synergy": {
+    "name": "Independent Resolve",
+    "units": [
+      "norway-home-guard-section",
+      "norway-kystjeger-detachment"
+    ],
+    "text": "Either may Rally or Regroup for partner; once per round shared, within 6 inches and LOS, both in play, initiator Steady or Shaken, recipient eligible; normal costs; recipient retains activation.",
+    "status": "provisional"
+  }
+}

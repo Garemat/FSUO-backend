@@ -1,0 +1,48 @@
+{
+  "id": "finland-jaeger-medic-team",
+  "name": "Jaeger Medic Team",
+  "faction": "finland",
+  "order": 7,
+  "role": "Medic",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 21,
+  "models": 2,
+  "oe": 2,
+  "de": 3,
+  "e": 3,
+  "move": 7,
+  "sprint": 11,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "MED"
+  ],
+  "abilities": [
+    {
+      "name": "Sisu Care",
+      "text": "Once per round: up to two eligible friendly recipients within 2″ each remove 1 Suppression; either or both may be Broken.",
+      "frequency": "round"
+    },
+    {
+      "name": "Unwavering Care",
+      "text": "Once per round: ignore the Medic’s own negative Shaken modifier during Medical Assistance.",
+      "frequency": "round"
+    },
+    {
+      "name": "Enduring Spirit",
+      "text": "Once per game: successful Medical Assistance removes 1 extra Suppression from a Pinned or Broken recipient.",
+      "frequency": "battle"
+    }
+  ],
+  "sharedAbilities": [
+    "geneva-convention",
+    "medical-team"
+  ],
+  "source": "15 December Medic override"
+}

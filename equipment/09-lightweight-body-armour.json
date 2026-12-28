@@ -1,0 +1,8 @@
+{
+  "id": "lightweight-body-armour",
+  "name": "Lightweight Body Armour",
+  "order": 9,
+  "points": 5,
+  "text": "Once per round ignore one negative Shaken E modifier",
+  "status": "provisional"
+}

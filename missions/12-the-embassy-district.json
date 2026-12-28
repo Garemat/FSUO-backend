@@ -1,0 +1,30 @@
+{
+  "id": "the-embassy-district",
+  "number": 12,
+  "name": "The Embassy District",
+  "subtitle": "Archive retrieval",
+  "brief": "A deserted diplomatic district holds sealed documents and silent communication terminals. Both sides race to secure the archives.",
+  "layout": "vertical",
+  "objectives": {
+    "A": "Consulate",
+    "B": "Records Annex",
+    "C": "Comms Office"
+  },
+  "prioritySectors": [
+    "Q2",
+    "Q3"
+  ],
+  "scenarioRule": "The first player to control two different objectives simultaneously gains 1 bonus VP, once per mission.",
+  "scenarioRuleStatus": "provisional",
+  "tasks": [
+    {
+      "role": "REC",
+      "objective": "B"
+    },
+    {
+      "role": "CMD",
+      "objective": "C"
+    }
+  ],
+  "tasksStatus": "provisional"
+}

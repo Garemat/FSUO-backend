@@ -1,0 +1,6 @@
+{
+  "id": "rappel",
+  "name": "Rappel / Line Launcher",
+  "text": "1 CP, replaces Sprint. Start adjacent to a marked access point; move the unit up or down between levels if the base fits. Once per activation; not while Pinned or Broken. No ranged attack or throw afterwards; later interaction tests suffer −1 fatigue die that cannot be offset. During the transfer: this unit DE −1 and opposing ranged attackers OE +1. Minimum 1D6.",
+  "status": "provisional"
+}

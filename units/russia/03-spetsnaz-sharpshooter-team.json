@@ -1,0 +1,36 @@
+{
+  "id": "russia-spetsnaz-sharpshooter-team",
+  "name": "Spetsnaz Sharpshooter Team",
+  "faction": "russia",
+  "order": 3,
+  "role": "Sharpshooter",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 32,
+  "models": 2,
+  "oe": 4,
+  "de": 2,
+  "e": 2,
+  "move": 6,
+  "sprint": 10,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Predatory Observation",
+      "text": "Once per round, on a normal ranged attack against a Shaken target, ignore 1 defensive cover die. Cannot combine with Converging Pressure or another passive on that attack.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "surprise-activation"
+  ],
+  "source": "Russia/UK revised unit cards · provisional",
+  "status": "provisional"
+}

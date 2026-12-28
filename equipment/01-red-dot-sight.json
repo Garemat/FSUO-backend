@@ -1,0 +1,11 @@
+{
+  "id": "red-dot-sight",
+  "name": "Red Dot Sight",
+  "order": 1,
+  "points": 5,
+  "text": "+1 OE die",
+  "status": "provisional",
+  "effects": {
+    "oe": 1
+  }
+}

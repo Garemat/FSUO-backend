@@ -1,0 +1,7 @@
+{
+  "id": "main-blinding-light",
+  "deck": "main",
+  "number": 23,
+  "name": "Blinding Light",
+  "text": "Both players apply -1 die to all Effectiveness tests (OE, DE, general E) until round end. Minimum 1D6."
+}

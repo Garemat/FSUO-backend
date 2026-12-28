@@ -1,0 +1,34 @@
+{
+  "id": "france-groupe-dappui",
+  "name": "Groupe d’Appui",
+  "faction": "france",
+  "order": 6,
+  "role": "Heavy support",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 26,
+  "models": 2,
+  "oe": 3,
+  "de": 3,
+  "e": 2,
+  "move": 6,
+  "sprint": 10,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "SUP"
+  ],
+  "abilities": [
+    {
+      "name": "Controlled Fire",
+      "text": "When stationary, the first normal ranged test gains +1 die; on a win, add 1 Suppression. Once per game, transfer 1 ammo within 5″."
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

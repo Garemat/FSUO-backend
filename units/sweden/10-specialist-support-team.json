@@ -1,0 +1,35 @@
+{
+  "id": "sweden-specialist-support-team",
+  "name": "Specialist Support Team",
+  "faction": "sweden",
+  "order": 10,
+  "role": "Support",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 25,
+  "models": 2,
+  "oe": 2,
+  "de": 2,
+  "e": 3,
+  "move": 6,
+  "sprint": 10,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Stun"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "DES"
+  ],
+  "abilities": [
+    {
+      "name": "Target Designation",
+      "text": "Choose a visible Shaken opposing unit within 12″ and line of sight. It rerolls all successful dice on its next Secure attempt.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

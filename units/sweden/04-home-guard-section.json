@@ -1,0 +1,33 @@
+{
+  "id": "sweden-home-guard-section",
+  "name": "Home Guard Section",
+  "faction": "sweden",
+  "order": 4,
+  "role": "Infantry",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 23,
+  "models": 4,
+  "oe": 2,
+  "de": 4,
+  "e": 2,
+  "move": 5,
+  "sprint": 9,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Frag"
+  ],
+  "slots": 1,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Defend the Ground",
+      "text": "When defending an objective in cover, ignore the first Suppression from an opposing attack each round.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

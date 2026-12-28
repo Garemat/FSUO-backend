@@ -1,0 +1,34 @@
+{
+  "id": "south-korea-weapons-support-team",
+  "name": "Weapons Support Team",
+  "faction": "south-korea",
+  "order": 9,
+  "role": "Heavy support",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 23,
+  "models": 2,
+  "oe": 3,
+  "de": 3,
+  "e": 2,
+  "move": 6,
+  "sprint": 10,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Frag"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "SUP"
+  ],
+  "abilities": [
+    {
+      "name": "Area Denial",
+      "text": "Declare before attack; if win, target −2″ Move/Sprint until end of next activation."
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

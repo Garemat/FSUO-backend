@@ -1,0 +1,12 @@
+{
+  "id": "ballistic-shield",
+  "name": "Ballistic Shield",
+  "order": 2,
+  "points": 5,
+  "text": "+1 DE die; −1 inch Move",
+  "status": "provisional",
+  "effects": {
+    "de": 1,
+    "move": -1
+  }
+}

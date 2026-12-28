@@ -1,0 +1,9 @@
+{
+  "id": "tungsten-rounds",
+  "name": "Tungsten Rounds",
+  "order": 27,
+  "points": 6,
+  "text": "First ranged volley: reduce opposing cover bonus by one die; Heavy +1, Light +0, no cover +0. Minimum 1D6. Refresh timing unconfirmed. One ammunition upgrade per unit.",
+  "status": "provisional",
+  "group": "ammunition"
+}

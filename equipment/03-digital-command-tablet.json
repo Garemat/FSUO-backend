@@ -1,0 +1,11 @@
+{
+  "id": "digital-command-tablet",
+  "name": "Digital Command Tablet",
+  "order": 3,
+  "points": 7,
+  "text": "+1 E die",
+  "status": "provisional",
+  "effects": {
+    "e": 1
+  }
+}

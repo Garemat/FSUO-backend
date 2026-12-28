@@ -1,0 +1,8 @@
+{
+  "id": "portable-surveillance-module",
+  "name": "Portable Surveillance Module",
+  "order": 13,
+  "points": 5,
+  "text": "Reveal one concealed marker during setup",
+  "status": "provisional"
+}

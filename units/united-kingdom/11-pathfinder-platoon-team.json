@@ -1,0 +1,38 @@
+{
+  "id": "united-kingdom-pathfinder-platoon-team",
+  "name": "Pathfinder Platoon Team",
+  "faction": "united-kingdom",
+  "order": 11,
+  "role": "Objective specialist",
+  "command": false,
+  "elite": false,
+  "expansion": true,
+  "points": 18,
+  "models": 2,
+  "oe": 2,
+  "de": 2,
+  "e": 3,
+  "move": 7,
+  "sprint": 11,
+  "weapon": {
+    "class": "Focused",
+    "range": 12
+  },
+  "ammo": 6,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 1,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Disciplined Progress",
+      "text": "Once per round, when attempting to Secure an objective that already contains friendly Progress, this unit may reroll one failed Secure die.",
+      "frequency": "round",
+      "status": "provisional"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "15 December developer profile · provisional",
+  "status": "provisional"
+}

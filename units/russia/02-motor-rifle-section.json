@@ -1,0 +1,34 @@
+{
+  "id": "russia-motor-rifle-section",
+  "name": "Motor Rifle Section",
+  "faction": "russia",
+  "order": 2,
+  "role": "Infantry",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 23,
+  "models": 4,
+  "oe": 3,
+  "de": 3,
+  "e": 4,
+  "move": 6,
+  "sprint": 10,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Frag"
+  ],
+  "slots": 1,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Hold the Street",
+      "text": "While in cover within 1″ of an objective it controls, gain +1 defensive die against the first normal ranged attack each round (defensive cap +2).",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Russia/UK revised unit cards · provisional",
+  "status": "provisional"
+}

@@ -1,0 +1,59 @@
+name: Publish game data
+
+# Every change to the game content on main becomes a new data release.
+# The FSUO app repository picks the release up by itself.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "config/**"
+      - "equipment/**"
+      - "events/**"
+      - "factions/**"
+      - "missions/**"
+      - "objectives/**"
+      - "rules/**"
+      - "scripts/**"
+      - "shared-abilities/**"
+      - "units/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Choose the next version number
+        id: version
+        run: |
+          latest=$(git tag --list 'v*' --sort=-v:refname | head -1)
+          if [ -z "$latest" ]; then
+            next=v1.0.0
+          else
+            IFS=. read -r major minor patch <<< "${latest#v}"
+            next="v$major.$minor.$((patch + 1))"
+          fi
+          echo "tag=$next" >> "$GITHUB_OUTPUT"
+
+      - name: Check and build
+        env:
+          DATA_VERSION: ${{ steps.version.outputs.tag }}
+        run: python3 scripts/build.py
+
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.version.outputs.tag }}
+        run: |
+          gh release create "$TAG" build/compendium.json \
+            --target "$GITHUB_SHA" --title "Game data $TAG" --generate-notes

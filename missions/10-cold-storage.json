@@ -1,0 +1,30 @@
+{
+  "id": "cold-storage",
+  "number": 10,
+  "name": "Cold Storage",
+  "subtitle": "Supply depot emergency",
+  "brief": "A damaged refrigerated depot contains the district last usable reserves. Emergency lighting flickers between storage halls.",
+  "layout": "horizontal",
+  "objectives": {
+    "A": "Loading Dock",
+    "B": "Cold Store",
+    "C": "Dispatch Office"
+  },
+  "prioritySectors": [
+    "Q2",
+    "Q4"
+  ],
+  "scenarioRule": "At the end of Round 4, the player controlling at least two objectives gains 1 bonus VP.",
+  "scenarioRuleStatus": "provisional",
+  "tasks": [
+    {
+      "role": "ENG",
+      "objective": "B"
+    },
+    {
+      "role": "SUP",
+      "objective": "A"
+    }
+  ],
+  "tasksStatus": "provisional"
+}

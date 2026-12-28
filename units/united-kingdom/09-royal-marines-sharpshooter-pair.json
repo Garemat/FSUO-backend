@@ -1,0 +1,36 @@
+{
+  "id": "united-kingdom-royal-marines-sharpshooter-pair",
+  "name": "Royal Marines Sharpshooter Pair",
+  "faction": "united-kingdom",
+  "order": 9,
+  "role": "Sharpshooter",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 32,
+  "models": 2,
+  "oe": 4,
+  "de": 2,
+  "e": 2,
+  "move": 6,
+  "sprint": 10,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Counterwatch",
+      "text": "Once per round, if this unit wins a normal ranged attack, the target cannot use Weapons Free (formerly Opportunity Fire) until the end of its next activation.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "surprise-activation"
+  ],
+  "source": "Russia/UK revised unit cards · provisional",
+  "status": "provisional"
+}

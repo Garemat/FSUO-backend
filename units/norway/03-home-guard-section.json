@@ -1,0 +1,32 @@
+{
+  "id": "norway-home-guard-section",
+  "name": "Home Guard Section",
+  "faction": "norway",
+  "order": 3,
+  "role": "Infantry",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 23,
+  "models": 4,
+  "oe": 3,
+  "de": 4,
+  "e": 3,
+  "move": 5,
+  "sprint": 9,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Frag"
+  ],
+  "slots": 1,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Prepared Positions",
+      "text": "Enhanced cover defence, within +2 cap; Sprint does not qualify."
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

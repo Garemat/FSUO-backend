@@ -1,0 +1,7 @@
+{
+  "id": "desperate-mission-compromised",
+  "deck": "desperate",
+  "number": 9,
+  "name": "Mission Compromised",
+  "text": "Reset all primary objective dials to 0 (neutral), clearing primary Progress and ownership. This is the sole exception to permanent primary Progress and ownership. Previously earned VP and secondary/specialist Progress remain unchanged. Retain prior ownership history."
+}

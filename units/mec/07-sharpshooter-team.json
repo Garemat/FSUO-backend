@@ -1,0 +1,57 @@
+{
+  "id": "mec-sharpshooter-team",
+  "name": "Sharpshooter Team",
+  "faction": "mec",
+  "order": 7,
+  "role": "Sharpshooter",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 33,
+  "models": 2,
+  "oe": 4,
+  "de": 2,
+  "e": 2,
+  "move": 5,
+  "sprint": 9,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Stun"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "OBS"
+  ],
+  "abilities": [
+    {
+      "name": "Tactical Redeployment",
+      "text": "After reveal, reposition within own deployment zone before Round 1; no activation/CP.",
+      "frequency": "battle"
+    },
+    {
+      "name": "Predatory Precision",
+      "text": "+1 die against opponent with 2+ Suppression."
+    },
+    {
+      "name": "Concealed",
+      "text": "Start Concealed: cannot be targeted by normal ranged tests; cannot Secure or contest. Reveal voluntarily or on first ranged test; the token cannot return.",
+      "status": "provisional"
+    },
+    {
+      "name": "Primary Critical",
+      "text": "Primary weapon triggers its critical on a natural 5+. The secondary weapon uses the ordinary natural 6.",
+      "status": "provisional"
+    },
+    {
+      "name": "Secondary Weapon",
+      "text": "Personal 6 in, OE2, 2 uses.",
+      "status": "provisional"
+    }
+  ],
+  "sharedAbilities": [
+    "surprise-activation"
+  ],
+  "source": "6 December clarified card; printed movement provisional",
+  "status": "provisional"
+}

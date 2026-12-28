@@ -1,0 +1,8 @@
+{
+  "id": "broken-but-not-beaten",
+  "number": 24,
+  "name": "Broken but Not Beaten",
+  "vp": 6,
+  "text": "At the end of Round 4, your recorded VP must be at least 5 VP below your opponent’s. At the end of Round 6, after all other scoring but before adding any reward for this card, your VP must equal or exceed your opponent’s. Use the same pre-reward scoring snapshot for both players. Score at end of game.",
+  "status": "provisional"
+}

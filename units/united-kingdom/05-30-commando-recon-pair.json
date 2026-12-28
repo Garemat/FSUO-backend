@@ -1,0 +1,34 @@
+{
+  "id": "united-kingdom-30-commando-recon-pair",
+  "name": "30 Commando Recon Pair",
+  "faction": "united-kingdom",
+  "order": 5,
+  "role": "Recon",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 25,
+  "models": 2,
+  "oe": 3,
+  "de": 2,
+  "e": 4,
+  "move": 7,
+  "sprint": 11,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Recon Report",
+      "text": "Once per round mark a visible enemy within 18″. The next British normal ranged attack against it ignores 1 Light Cover defensive die; expires at round end.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Russia/UK revised unit cards · provisional",
+  "status": "provisional"
+}

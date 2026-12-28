@@ -1,0 +1,11 @@
+{
+  "id": "identification-system",
+  "name": "Identification System",
+  "order": 14,
+  "points": 4,
+  "text": "Draw one extra secondary before keeping two",
+  "status": "provisional",
+  "effects": {
+    "objectiveDraw": 1
+  }
+}

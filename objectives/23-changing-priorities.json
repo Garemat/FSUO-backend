@@ -1,0 +1,9 @@
+{
+  "id": "changing-priorities",
+  "number": 23,
+  "name": "Changing Priorities",
+  "vp": 6,
+  "text": "Score primary VP from two different high-priority objective markers in two different rounds. Score at the end of the second qualifying round. Redraw if the battle plan has a permanently fixed high-priority objective.",
+  "redrawIf": "The battle plan has a permanently fixed high-priority objective.",
+  "status": "provisional"
+}

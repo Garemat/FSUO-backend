@@ -1,0 +1,36 @@
+{
+  "id": "united-kingdom-45-commando-royal-marines-pair",
+  "name": "45 Commando Royal Marines Pair",
+  "faction": "united-kingdom",
+  "order": 4,
+  "role": "Infantry",
+  "command": false,
+  "elite": true,
+  "expansion": false,
+  "points": 29,
+  "models": 2,
+  "oe": 4,
+  "de": 4,
+  "e": 4,
+  "move": 7,
+  "sprint": 11,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Commando Momentum",
+      "text": "Once per round after a normal Move, gain +1 die on a technical Interact this activation. No bonus following Sprint.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "elite-activation"
+  ],
+  "source": "Russia/UK revised unit cards · provisional",
+  "status": "provisional"
+}

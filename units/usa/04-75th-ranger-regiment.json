@@ -1,0 +1,64 @@
+{
+  "id": "usa-75th-ranger-regiment",
+  "name": "75th Ranger Regiment",
+  "faction": "usa",
+  "order": 4,
+  "role": "Infantry",
+  "command": false,
+  "elite": true,
+  "expansion": false,
+  "points": 33,
+  "models": 2,
+  "oe": 3,
+  "de": 3,
+  "e": 4,
+  "move": 7,
+  "sprint": 11,
+  "weapon": {
+    "class": "Focused",
+    "range": 12
+  },
+  "ammo": 6,
+  "grenades": [
+    "Stun"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Tactical Infiltration",
+      "text": "After normal Move, one visible opponent within 6 in: -1 next Secure this round."
+    },
+    {
+      "name": "Precision Coordination",
+      "text": "After this unit attacks, next other friendly USA attack against that target this round: +1 die."
+    },
+    {
+      "name": "Target Spotted",
+      "text": "Mark visible opponent; friendly ranged tests reduce its cover defense by one die until round end.",
+      "frequency": "round"
+    },
+    {
+      "name": "Tactical Precision",
+      "text": "Reroll one failed normal ranged die against Shaken target.",
+      "frequency": "round"
+    },
+    {
+      "name": "Mission Focus",
+      "text": "Reroll one failed Secure die.",
+      "frequency": "battle",
+      "status": "provisional"
+    },
+    {
+      "name": "Specialist Adaptability",
+      "text": "Reroll one failed eligible secondary objective test.",
+      "frequency": "battle",
+      "status": "provisional"
+    }
+  ],
+  "sharedAbilities": [
+    "elite-activation",
+    "rappel"
+  ],
+  "source": "6 December clarified card; later 2.5 rules override conflicting legacy text"
+}

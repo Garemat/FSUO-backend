@@ -1,0 +1,12 @@
+{
+  "id": "well-worn-boots",
+  "name": "Well-Worn Boots",
+  "order": 28,
+  "points": 5,
+  "text": "Permanent +2″ Move and +2″ Sprint. Provisional playtest.",
+  "status": "provisional",
+  "effects": {
+    "move": 2,
+    "sprint": 2
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "norway-recon-team",
+  "name": "Recon Team",
+  "faction": "norway",
+  "order": 5,
+  "role": "Recon",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 25,
+  "models": 2,
+  "oe": 3,
+  "de": 2,
+  "e": 4,
+  "move": 7,
+  "sprint": 11,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Frag"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "REC"
+  ],
+  "abilities": [
+    {
+      "name": "Battlefield Observation",
+      "text": "Designate visible target; first other Norwegian ranged attack +1 die. Own Secure +1."
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

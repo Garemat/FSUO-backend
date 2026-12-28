@@ -1,0 +1,31 @@
+{
+  "id": "russia",
+  "name": "Russia",
+  "code": "RUS",
+  "order": 9,
+  "status": "provisional",
+  "title": "The Eastern Resolve",
+  "quote": "From uncertainty, we rebuild.",
+  "identity": "Persistence, resource management and sustained performance.",
+  "history": [
+    "Russia regarded the Global Stability Initiative as an attempt to concentrate international influence within American-led institutions.",
+    "In response, it established the Eurasian Sovereignty Accord in 2033, offering participating nations an alternative economic partnership.",
+    "The emergence of two competing international systems accelerated political divisions and disrupted existing trade relationships.",
+    "Neither framework proved capable of preventing the global collapse.",
+    "Russia, like the United States, found itself confronted by the consequences of policies intended to protect its national interests.",
+    "By 2038, economic pressures and fragmented supply networks have forced Russia to reconsider many of its earlier ambitions.",
+    "Its priorities now centre on restoring economic continuity, preserving national independence and rebuilding regional relationships.",
+    "Russia's leadership remains convinced that the future cannot depend upon a single international authority.",
+    "Its survival depends upon its ability to rebuild."
+  ],
+  "armyPassive": null,
+  "synergy": {
+    "name": "Reserve Conversion",
+    "units": [
+      "russia-battalion-command-group",
+      "russia-materiel-support-detachment"
+    ],
+    "text": "End round exchange 1 unspent CO for 1 Supply OR start round exchange 2 Supply for 1 CO. Once per round either direction; both in play and Steady or Shaken; capacity limits apply.",
+    "status": "provisional"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "forgotten-tunnels",
+  "number": 14,
+  "name": "Forgotten Tunnels",
+  "subtitle": "Underground access points",
+  "brief": "The entrances to a disused underground utility network have been found. All access must be controlled from the streets above.",
+  "layout": "diagonal-nw-se",
+  "objectives": {
+    "A": "Vent Shaft",
+    "B": "Service Entrance",
+    "C": "Maintenance Hatch"
+  },
+  "prioritySectors": [
+    "Q2",
+    "Q3"
+  ],
+  "scenarioRule": "The first Secure at each objective lets the capturing player grant +1 die to the next normal Rally test by a friendly unit within 6 inches.",
+  "scenarioRuleStatus": "provisional",
+  "tasks": [
+    {
+      "role": "REC",
+      "objective": "B"
+    },
+    {
+      "role": "ENG",
+      "objective": "C"
+    }
+  ],
+  "tasksStatus": "provisional"
+}

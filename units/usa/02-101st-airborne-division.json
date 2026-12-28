@@ -1,0 +1,43 @@
+{
+  "id": "usa-101st-airborne-division",
+  "name": "101st Airborne Division",
+  "faction": "usa",
+  "order": 2,
+  "role": "Infantry",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 22,
+  "models": 4,
+  "oe": 3,
+  "de": 3,
+  "e": 3,
+  "move": 6,
+  "sprint": 10,
+  "weapon": {
+    "class": "Standard Issue",
+    "range": 12
+  },
+  "ammo": 6,
+  "grenades": [
+    "Frag"
+  ],
+  "slots": 1,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Fireteam Discipline",
+      "text": "Reroll one failed Secure die.",
+      "frequency": "round"
+    },
+    {
+      "name": "Objective Assault",
+      "text": "Move up to 5 in and Secure for 1 CP total; normal eligibility."
+    }
+  ],
+  "sharedAbilities": [],
+  "notes": [
+    "Legacy category retained pending revised label."
+  ],
+  "source": "6 December clarified card; later 2.5 rules override conflicting legacy text"
+}

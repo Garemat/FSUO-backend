@@ -1,0 +1,39 @@
+{
+  "id": "usa-urban-shock-team",
+  "name": "Urban Shock Team",
+  "faction": "usa",
+  "order": 10,
+  "role": "Urban specialist",
+  "command": false,
+  "elite": false,
+  "expansion": true,
+  "points": 28,
+  "models": 3,
+  "oe": 5,
+  "de": 2,
+  "e": 3,
+  "move": 6,
+  "sprint": 10,
+  "weapon": {
+    "class": "Personal",
+    "range": 6
+  },
+  "ammo": 6,
+  "grenades": [
+    "Stun"
+  ],
+  "slots": 1,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Shock Impact",
+      "text": "−1 die on the target’s next OE test.",
+      "status": "provisional"
+    }
+  ],
+  "sharedAbilities": [
+    "shock-effect"
+  ],
+  "source": "6 December clarified card; later 2.5 rules override conflicting legacy text",
+  "status": "provisional"
+}

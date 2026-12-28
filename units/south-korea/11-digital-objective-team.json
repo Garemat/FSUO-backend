@@ -1,0 +1,38 @@
+{
+  "id": "south-korea-digital-objective-team",
+  "name": "Digital Objective Team",
+  "faction": "south-korea",
+  "order": 11,
+  "role": "Objective specialist",
+  "command": false,
+  "elite": false,
+  "expansion": true,
+  "points": 18,
+  "models": 2,
+  "oe": 2,
+  "de": 2,
+  "e": 3,
+  "move": 7,
+  "sprint": 11,
+  "weapon": {
+    "class": "Focused",
+    "range": 12
+  },
+  "ammo": 6,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 1,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Integrated Systems",
+      "text": "Once per battle, this unit may reroll up to two failed Secure dice from the same test.",
+      "frequency": "battle",
+      "status": "provisional"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "15 December developer profile · provisional",
+  "status": "provisional"
+}

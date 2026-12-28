@@ -1,0 +1,7 @@
+{
+  "id": "surprise-activation",
+  "name": "Surprise Activation",
+  "text": "The first designated primary Sharpshooter attack prevents the target from using its Evasive Reposition reaction. The benefit is automatically expended.",
+  "frequency": "battle",
+  "status": "trial"
+}

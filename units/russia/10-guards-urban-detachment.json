@@ -1,0 +1,39 @@
+{
+  "id": "russia-guards-urban-detachment",
+  "name": "Guards Urban Detachment",
+  "faction": "russia",
+  "order": 10,
+  "role": "Urban specialist",
+  "command": false,
+  "elite": false,
+  "expansion": true,
+  "points": 28,
+  "models": 3,
+  "oe": 5,
+  "de": 2,
+  "e": 3,
+  "move": 6,
+  "sprint": 10,
+  "weapon": {
+    "class": "Personal",
+    "range": 6
+  },
+  "ammo": 6,
+  "grenades": [
+    "Stun"
+  ],
+  "slots": 1,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Disorientation",
+      "text": "No positive dice-pool modifiers during the target’s next activation.",
+      "status": "provisional"
+    }
+  ],
+  "sharedAbilities": [
+    "shock-effect"
+  ],
+  "source": "15 December developer profile · provisional",
+  "status": "provisional"
+}

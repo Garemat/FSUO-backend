@@ -1,0 +1,36 @@
+{
+  "id": "united-kingdom-3-para-assault-team",
+  "name": "3 PARA Assault Team",
+  "faction": "united-kingdom",
+  "order": 3,
+  "role": "Infantry",
+  "command": false,
+  "elite": true,
+  "expansion": false,
+  "points": 27,
+  "models": 3,
+  "oe": 4,
+  "de": 3,
+  "e": 4,
+  "move": 7,
+  "sprint": 11,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Stun"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "First on Site",
+      "text": "Once per round after a normal Move, gain +1 die on one Secure attempt in the same activation. Cannot offset Sprint fatigue.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "elite-activation"
+  ],
+  "source": "Russia/UK revised unit cards · provisional",
+  "status": "provisional"
+}

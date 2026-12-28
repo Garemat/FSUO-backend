@@ -1,0 +1,37 @@
+{
+  "id": "norway-sharpshooter-team",
+  "name": "Sharpshooter Team",
+  "faction": "norway",
+  "order": 9,
+  "role": "Sharpshooter",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 34,
+  "models": 2,
+  "oe": 4,
+  "de": 2,
+  "e": 2,
+  "move": 6,
+  "sprint": 10,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "OBS"
+  ],
+  "abilities": [
+    {
+      "name": "Battlefield Sentinel",
+      "text": "Once per round, after a visible enemy within 24″ completes a normal Move, mark it Observed. Until round end, the next Norwegian ranged attack against it ignores one defensive cover die. Marker expires on use or at round end. No extra attack, reaction or activation. Cannot combine with Battlefield Observation on the same attack.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "surprise-activation"
+  ],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

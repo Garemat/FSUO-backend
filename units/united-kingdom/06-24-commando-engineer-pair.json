@@ -1,0 +1,36 @@
+{
+  "id": "united-kingdom-24-commando-engineer-pair",
+  "name": "24 Commando Engineer Pair",
+  "faction": "united-kingdom",
+  "order": 6,
+  "role": "Engineer",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 24,
+  "models": 2,
+  "oe": 2,
+  "de": 3,
+  "e": 3,
+  "move": 5,
+  "sprint": 9,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Rapid Works",
+      "text": "Once per round gain +1 die on a technical Interact involving terrain, barricades or objectives. Universal engineer rules remain.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "engineer-kit"
+  ],
+  "source": "Russia/UK revised unit cards · provisional",
+  "status": "provisional"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "mec-territorial-advance-team",
+  "name": "Territorial Advance Team",
+  "faction": "mec",
+  "order": 11,
+  "role": "Objective specialist",
+  "command": false,
+  "elite": false,
+  "expansion": true,
+  "points": 18,
+  "models": 2,
+  "oe": 2,
+  "de": 2,
+  "e": 3,
+  "move": 7,
+  "sprint": 11,
+  "weapon": {
+    "class": "Focused",
+    "range": 12
+  },
+  "ammo": 6,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 1,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Territorial Commitment",
+      "text": "Once per round, when attempting to Secure an objective previously controlled by MEC, this unit may reroll one failed Secure die.",
+      "frequency": "round",
+      "status": "provisional"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "6 December clarified card; later 2.5 rules override conflicting legacy text",
+  "status": "provisional"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "support-air-strike",
+  "deck": "support",
+  "number": 1,
+  "name": "Air Strike",
+  "text": "Abstract event card: D6 1 no effect; 2–3 randomly selected in-play card +2 status tokens; 4–5 nominated in-play event card +2; 6 distribute 3 among in-play cards. Normal tracker and recovery rules. Discard after use."
+}

@@ -1,0 +1,8 @@
+{
+  "id": "denied-control",
+  "number": 27,
+  "name": "Denied Control",
+  "vp": 6,
+  "text": "Earn a qualifying neutralisation reward on each of the three distinct primary objectives. Each marker counts once; rewards need not occur in same round. Automatic resets do not qualify. Score immediately after third qualifying reward. Requires provisional neutralisation scoring rule.",
+  "status": "provisional"
+}

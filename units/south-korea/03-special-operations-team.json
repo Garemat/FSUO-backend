@@ -1,0 +1,35 @@
+{
+  "id": "south-korea-special-operations-team",
+  "name": "Special Operations Team",
+  "faction": "south-korea",
+  "order": 3,
+  "role": "Infantry",
+  "command": false,
+  "elite": true,
+  "expansion": false,
+  "points": 26,
+  "models": 2,
+  "oe": 4,
+  "de": 3,
+  "e": 4,
+  "move": 7,
+  "sprint": 11,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Stun"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Tactical Disruption",
+      "text": "After Move, visible enemy within 6″ −1 die next Secure; once per round.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "elite-activation"
+  ],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

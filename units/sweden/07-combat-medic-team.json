@@ -1,0 +1,48 @@
+{
+  "id": "sweden-combat-medic-team",
+  "name": "Combat Medic Team",
+  "faction": "sweden",
+  "order": 7,
+  "role": "Medic",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 22,
+  "models": 2,
+  "oe": 2,
+  "de": 3,
+  "e": 3,
+  "move": 7,
+  "sprint": 11,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "MED"
+  ],
+  "abilities": [
+    {
+      "name": "Battlefield Stabilisation",
+      "text": "Once per round: eligible recipient within 3″ removes 1 Suppression, including Broken. Shaken-only next-Rally benefit retained.",
+      "frequency": "round"
+    },
+    {
+      "name": "Coordinated Care",
+      "text": "Once per round: reroll one failed Medical Assistance die when another eligible friendly unit is within 2″.",
+      "frequency": "round"
+    },
+    {
+      "name": "Collective Resolve",
+      "text": "Once per game: successful treatment removes 1 extra Suppression if the recipient is Broken.",
+      "frequency": "battle"
+    }
+  ],
+  "sharedAbilities": [
+    "geneva-convention",
+    "medical-team"
+  ],
+  "source": "15 December Medic override"
+}

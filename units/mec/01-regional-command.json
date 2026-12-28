@@ -1,0 +1,48 @@
+{
+  "id": "mec-regional-command",
+  "name": "Regional Command",
+  "faction": "mec",
+  "order": 1,
+  "role": "Command",
+  "command": true,
+  "elite": false,
+  "expansion": false,
+  "points": 22,
+  "models": 2,
+  "oe": 3,
+  "de": 3,
+  "e": 3,
+  "move": 5,
+  "sprint": 9,
+  "weapon": {
+    "class": "Standard Issue",
+    "range": 12
+  },
+  "ammo": 6,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "CMD"
+  ],
+  "abilities": [
+    {
+      "name": "Distributed Command",
+      "text": "18 in Command Order range."
+    },
+    {
+      "name": "Steady the Line",
+      "text": "One friendly MEC unit within 6 in gains +1 Rally die.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "command-presence",
+    "rappel"
+  ],
+  "notes": [
+    "Legacy category retained."
+  ],
+  "source": "6 December clarified card; later 2.5 rules override conflicting legacy text"
+}

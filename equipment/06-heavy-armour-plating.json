@@ -1,0 +1,8 @@
+{
+  "id": "heavy-armour-plating",
+  "name": "Heavy Armour Plating",
+  "order": 6,
+  "points": 6,
+  "text": "Reduce designated blast Suppression by one",
+  "status": "provisional"
+}

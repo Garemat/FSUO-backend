@@ -1,0 +1,44 @@
+{
+  "id": "usa-1st-infantry-division",
+  "name": "1st Infantry Division",
+  "faction": "usa",
+  "order": 1,
+  "role": "Command",
+  "command": true,
+  "elite": false,
+  "expansion": false,
+  "points": 22,
+  "models": 2,
+  "oe": 3,
+  "de": 3,
+  "e": 3,
+  "move": 5,
+  "sprint": 9,
+  "weapon": {
+    "class": "Assault",
+    "range": 8
+  },
+  "ammo": 6,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "CMD"
+  ],
+  "abilities": [
+    {
+      "name": "Command Presence (12″)",
+      "text": "Eligible allies within 12 in: +1 Rally result. Once per round, one shared reroll of one failed Rally or Secure die. Unavailable if Broken or eliminated. Issues Orders.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "command-presence",
+    "rappel"
+  ],
+  "notes": [
+    "Trial: free in 125-point format; baseline 22 pts. Previous Assault 12."
+  ],
+  "source": "6 December clarified card; later 2.5 rules override conflicting legacy text"
+}

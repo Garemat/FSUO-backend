@@ -1,0 +1,8 @@
+{
+  "id": "mission-logbook",
+  "name": "Mission Logbook",
+  "order": 5,
+  "points": 5,
+  "text": "Once per battle at start of Round 3 swap incomplete secondary for newly drawn eligible card; discard progress",
+  "status": "provisional"
+}

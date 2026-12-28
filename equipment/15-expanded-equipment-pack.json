@@ -1,0 +1,8 @@
+{
+  "id": "expanded-equipment-pack",
+  "name": "Expanded Equipment Pack",
+  "order": 15,
+  "points": 4,
+  "text": "Increase printed consumable capacity by two",
+  "status": "provisional"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "command-presence",
+  "name": "Command Presence",
+  "text": "Once per round, one eligible friendly unit within command range may reroll one failed die during either a Rally or Secure test. Costs 0 CP and 0 CO; available after the Command Element has activated. Unavailable if the Command Element is Broken or eliminated. Does not stack with another passive on the same test.",
+  "frequency": "round"
+}

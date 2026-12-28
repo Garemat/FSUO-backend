@@ -1,0 +1,35 @@
+{
+  "id": "south-korea-drone-reconnaissance-team",
+  "name": "Drone Reconnaissance Team",
+  "faction": "south-korea",
+  "order": 5,
+  "role": "Recon",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 24,
+  "models": 2,
+  "oe": 3,
+  "de": 2,
+  "e": 4,
+  "move": 7,
+  "sprint": 11,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Stun"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "REC"
+  ],
+  "abilities": [
+    {
+      "name": "Battlefield Exposure",
+      "text": "Once per round mark visible enemy within 18″; next ranged attack ignores 1 cover die.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

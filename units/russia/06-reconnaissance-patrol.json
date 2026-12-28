@@ -1,0 +1,34 @@
+{
+  "id": "russia-reconnaissance-patrol",
+  "name": "Reconnaissance Patrol",
+  "faction": "russia",
+  "order": 6,
+  "role": "Recon",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 25,
+  "models": 2,
+  "oe": 3,
+  "de": 2,
+  "e": 4,
+  "move": 7,
+  "sprint": 11,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Disruptive Sighting",
+      "text": "After a normal Move, once per round choose a visible enemy within 12″. That enemy suffers −1 die on its next Secure this round.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Russia/UK revised unit cards · provisional",
+  "status": "provisional"
+}

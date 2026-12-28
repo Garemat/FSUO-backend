@@ -1,0 +1,34 @@
+{
+  "id": "united-kingdom-29-commando-fire-support-pair",
+  "name": "29 Commando Fire Support Pair",
+  "faction": "united-kingdom",
+  "order": 8,
+  "role": "Heavy support",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 27,
+  "models": 2,
+  "oe": 3,
+  "de": 3,
+  "e": 2,
+  "move": 6,
+  "sprint": 9,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Frag"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Fire Control",
+      "text": "Once per round, after winning a normal Ranged Engagement, the target suffers −1 die on its next Secure before the end of its next activation.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Russia/UK revised unit cards · provisional",
+  "status": "provisional"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "finland-finnish-sharpshooter-team",
+  "name": "Finnish Sharpshooter Team",
+  "faction": "finland",
+  "order": 5,
+  "role": "Sharpshooter",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 31,
+  "models": 2,
+  "oe": 4,
+  "de": 2,
+  "e": 2,
+  "move": 6,
+  "sprint": 10,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "OBS"
+  ],
+  "abilities": [
+    {
+      "name": "Patient Aim",
+      "text": "If the unit does not Move or Sprint during its activation, gain +1 die on its next normal ranged test."
+    }
+  ],
+  "sharedAbilities": [
+    "surprise-activation"
+  ],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

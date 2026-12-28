@@ -1,0 +1,15 @@
+{
+  "id": "rangefinder-lens",
+  "name": "Rangefinder Lens",
+  "order": 4,
+  "points": 5,
+  "text": "Double printed range; Focused and Assault only",
+  "status": "provisional",
+  "effects": {
+    "rangeMultiplier": 2
+  },
+  "weaponClasses": [
+    "Focused",
+    "Assault"
+  ]
+}

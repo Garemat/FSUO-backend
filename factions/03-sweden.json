@@ -1,0 +1,30 @@
+{
+  "id": "sweden",
+  "name": "Sweden",
+  "code": "SWE",
+  "order": 3,
+  "status": "established",
+  "title": "The Nordic Shield",
+  "quote": "Together, we endure.",
+  "identity": "Cooperation, adaptability and collective resilience.",
+  "history": [
+    "Sweden initially regarded the Global Stability Initiative as an opportunity to preserve international cooperation.",
+    "As its political conditions became increasingly restrictive, Sweden instead advocated a humanitarian framework based upon mutual assistance and national independence.",
+    "When international supply networks collapsed, Swedish institutions redirected their efforts towards protecting displaced communities and maintaining essential public services.",
+    "Cooperation between civilian authorities, local communities and national institutions became the foundation of Swedish resilience.",
+    "By 2038, Sweden had established a reputation for reliability in a world increasingly defined by uncertainty.",
+    "Its representatives continue to support regional recovery programmes, even where competing international interests threaten their progress.",
+    "Sweden enters The Fracture not seeking dominance, but determined to demonstrate that cooperation remains possible.",
+    "A divided world does not have to remain divided."
+  ],
+  "armyPassive": null,
+  "synergy": {
+    "name": "Coordinated Advance",
+    "units": [
+      "sweden-reconnaissance-team",
+      "sweden-jagar-section"
+    ],
+    "text": "During Recon activation, unactivated Jägar may make free 3-inch Move toward designated visible opposing piece. Once per round; both Steady or Shaken; normal terrain; no CP or extra activation; Distributed Operations does not enhance.",
+    "status": "provisional"
+  }
+}

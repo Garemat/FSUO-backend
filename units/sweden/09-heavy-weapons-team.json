@@ -1,0 +1,35 @@
+{
+  "id": "sweden-heavy-weapons-team",
+  "name": "Heavy Weapons Team",
+  "faction": "sweden",
+  "order": 9,
+  "role": "Heavy support",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 28,
+  "models": 2,
+  "oe": 3,
+  "de": 3,
+  "e": 2,
+  "move": 6,
+  "sprint": 9,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Frag"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "SUP"
+  ],
+  "abilities": [
+    {
+      "name": "Area Denial",
+      "text": "After winning a normal ranged test, the target is Pinned: −1″ Move and no Sprint until its next activation.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

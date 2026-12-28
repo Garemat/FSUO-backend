@@ -1,0 +1,30 @@
+{
+  "id": "the-floodline",
+  "number": 8,
+  "name": "The Floodline",
+  "subtitle": "Flooded riverside quarter",
+  "brief": "Stormwater has filled the underpasses. Only scattered pumping and flood-control structures remain accessible.",
+  "layout": "diagonal-nw-se",
+  "objectives": {
+    "A": "Pump Station",
+    "B": "Bridge Control",
+    "C": "Floodgate"
+  },
+  "prioritySectors": [
+    "Q3",
+    "Q4"
+  ],
+  "scenarioRule": "Before deployment, mark two flooded areas as difficult terrain, at least 2 inches from any objective.",
+  "scenarioRuleStatus": "provisional",
+  "tasks": [
+    {
+      "role": "ENG",
+      "objective": "A"
+    },
+    {
+      "role": "REC",
+      "objective": "B"
+    }
+  ],
+  "tasksStatus": "provisional"
+}

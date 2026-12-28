@@ -1,0 +1,47 @@
+{
+  "id": "mec-combat-engineer-team",
+  "name": "Combat Engineer Team",
+  "faction": "mec",
+  "order": 8,
+  "role": "Engineer",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 26,
+  "models": 2,
+  "oe": 2,
+  "de": 3,
+  "e": 3,
+  "move": 5,
+  "sprint": 9,
+  "weapon": {
+    "class": "Personal",
+    "range": 6
+  },
+  "ammo": 6,
+  "grenades": [
+    "Stun"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "ENG"
+  ],
+  "abilities": [
+    {
+      "name": "Defensive Network",
+      "text": "After barricade construction, one friendly within 3 in may move up to 3 in into cover, even if activated. Barricade Heavy Cover +2."
+    },
+    {
+      "name": "Rubble Specialist",
+      "text": "Ignore the −2 in penalty on one normal Move through rubble or charge rough terrain; not Sprint.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "engineer-kit"
+  ],
+  "notes": [
+    "Trial 26 pts; baseline 27. Legacy Standard 6; proposed Personal label."
+  ],
+  "source": "6 December clarified card; later 2.5 rules override conflicting legacy text"
+}

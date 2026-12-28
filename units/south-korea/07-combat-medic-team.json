@@ -1,0 +1,48 @@
+{
+  "id": "south-korea-combat-medic-team",
+  "name": "Combat Medic Team",
+  "faction": "south-korea",
+  "order": 7,
+  "role": "Medic",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 21,
+  "models": 2,
+  "oe": 2,
+  "de": 3,
+  "e": 3,
+  "move": 7,
+  "sprint": 11,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "MED"
+  ],
+  "abilities": [
+    {
+      "name": "Digital Triage",
+      "text": "Once per round: change one natural 3 to a 4 during Medical Assistance. Replaces Rapid Treatment.",
+      "frequency": "round"
+    },
+    {
+      "name": "Integrated Diagnostics",
+      "text": "Once per game: reroll all failed Medical Assistance dice from one test.",
+      "frequency": "battle"
+    },
+    {
+      "name": "Automated Monitoring",
+      "text": "Once per game: repeat a failed medical specialist Interact test without spending an additional CP.",
+      "frequency": "battle"
+    }
+  ],
+  "sharedAbilities": [
+    "geneva-convention",
+    "medical-team"
+  ],
+  "source": "15 December Medic override"
+}

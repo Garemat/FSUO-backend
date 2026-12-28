@@ -1,0 +1,39 @@
+{
+  "id": "united-kingdom-royal-logistic-corps-support-pair",
+  "name": "Royal Logistic Corps Support Pair",
+  "faction": "united-kingdom",
+  "order": 12,
+  "role": "Logistics specialist",
+  "command": false,
+  "elite": false,
+  "expansion": true,
+  "points": 16,
+  "models": 2,
+  "oe": 2,
+  "de": 2,
+  "e": 2,
+  "move": 7,
+  "sprint": 11,
+  "weapon": {
+    "class": "Personal",
+    "range": 6
+  },
+  "ammo": 6,
+  "supply": 6,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 1,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Resource Accounting",
+      "text": "Once per battle, during a successful Resupply action, this unit may restore two eligible game tokens while expending only one supply token.",
+      "frequency": "battle",
+      "status": "provisional"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "15 December developer profile · provisional",
+  "status": "provisional"
+}

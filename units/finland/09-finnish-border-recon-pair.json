@@ -1,0 +1,34 @@
+{
+  "id": "finland-finnish-border-recon-pair",
+  "name": "Finnish Border Recon Pair",
+  "faction": "finland",
+  "order": 9,
+  "role": "Recon",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 18,
+  "models": 2,
+  "oe": 2,
+  "de": 2,
+  "e": 3,
+  "move": 7,
+  "sprint": 11,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "REC"
+  ],
+  "abilities": [
+    {
+      "name": "Trailwise",
+      "text": "Reduce the difficult-terrain Move or Sprint penalty by 1″. Does not stack."
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

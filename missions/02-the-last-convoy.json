@@ -1,0 +1,30 @@
+{
+  "id": "the-last-convoy",
+  "number": 2,
+  "name": "The Last Convoy",
+  "subtitle": "Abandoned supply column",
+  "brief": "An abandoned relief convoy blocks a shattered avenue. Its surviving cargo may decide which side can sustain its position.",
+  "layout": "vertical",
+  "objectives": {
+    "A": "Lead Vehicle",
+    "B": "Supply Carrier",
+    "C": "Rear Transport"
+  },
+  "prioritySectors": [
+    "Q2",
+    "Q3"
+  ],
+  "scenarioRule": "Once per player, after securing any convoy objective, remove one suppression level from the securing unit.",
+  "scenarioRuleStatus": "provisional",
+  "tasks": [
+    {
+      "role": "ENG",
+      "objective": "B"
+    },
+    {
+      "role": "MED",
+      "objective": "C"
+    }
+  ],
+  "tasksStatus": "provisional"
+}

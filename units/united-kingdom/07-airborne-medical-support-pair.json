@@ -1,0 +1,46 @@
+{
+  "id": "united-kingdom-airborne-medical-support-pair",
+  "name": "Airborne Medical Support Pair",
+  "faction": "united-kingdom",
+  "order": 7,
+  "role": "Medic",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 21,
+  "models": 2,
+  "oe": 2,
+  "de": 3,
+  "e": 3,
+  "move": 7,
+  "sprint": 11,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Buddy Aid",
+      "text": "Once per round after a normal Move: one eligible friendly recipient within 2″ removes 1 Suppression, including Broken. No extra activation or free Rally.",
+      "frequency": "round"
+    },
+    {
+      "name": "Regimental Care",
+      "text": "Once per round: reroll one failed Medical Assistance die when treating a recipient that received medical aid in an earlier round.",
+      "frequency": "round"
+    },
+    {
+      "name": "Duty of Care",
+      "text": "Once per game: a Medical Assistance test with zero successes removes 1 Suppression instead.",
+      "frequency": "battle"
+    }
+  ],
+  "sharedAbilities": [
+    "geneva-convention",
+    "medical-team"
+  ],
+  "source": "15 December Medic override"
+}

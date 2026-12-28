@@ -1,0 +1,102 @@
+{
+  "edition": "2.5",
+  "rulesDate": "2026-12-28",
+  "setting": "The Fracture",
+  "formats": [
+    {
+      "id": "standard",
+      "name": "Standard",
+      "points": 125,
+      "freeCommand": true
+    },
+    {
+      "id": "large",
+      "name": "Large battle",
+      "points": 175,
+      "freeCommand": true
+    }
+  ],
+  "uniqueUnits": true,
+  "resources": {
+    "cp": 6,
+    "cpCarry": 1,
+    "co": 2,
+    "rp": 2,
+    "storedOrders": 2
+  },
+  "suppression": {
+    "max": 5,
+    "ordinary": {
+      "shaken": 2,
+      "pinned": 3,
+      "broken": 4
+    },
+    "elite": {
+      "shaken": 2,
+      "pinned": 4,
+      "broken": 5
+    }
+  },
+  "dice": {
+    "success": 4,
+    "maxPositiveModifier": 2
+  },
+  "scoring": {
+    "priorityVp": 2,
+    "standardVp": 1,
+    "taskVp": 2,
+    "sectorVp": 1,
+    "secondaryDraw": 3,
+    "secondaryKeep": 2,
+    "secondaryCap": 12,
+    "secondaryCapWithBonus": 18,
+    "dialMax": 3,
+    "priorityRollRounds": [
+      2,
+      4,
+      6
+    ]
+  },
+  "eventRounds": {
+    "main": [
+      2,
+      3,
+      4
+    ],
+    "desperate": [
+      5,
+      6
+    ],
+    "support": [
+      4,
+      5,
+      6
+    ]
+  },
+  "rounds": [
+    {
+      "title": "Initial Contact",
+      "text": "Opposing forces encounter one another and begin manoeuvring."
+    },
+    {
+      "title": "Escalation",
+      "text": "Fighting intensifies as units contest key positions."
+    },
+    {
+      "title": "Intensifying Pressure",
+      "text": "Suppression and battlefield control become increasingly important."
+    },
+    {
+      "title": "Breaking Point",
+      "text": "Both forces struggle to maintain momentum and cohesion."
+    },
+    {
+      "title": "Final Push",
+      "text": "Remaining forces attempt to secure decisive objectives."
+    },
+    {
+      "title": "Last Stand",
+      "text": "The final opportunity to capture objectives and determine victory."
+    }
+  ]
+}

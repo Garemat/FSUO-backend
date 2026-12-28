@@ -1,0 +1,47 @@
+{
+  "id": "norway-field-medic",
+  "name": "Field Medic",
+  "faction": "norway",
+  "order": 7,
+  "role": "Medic",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 21,
+  "models": 2,
+  "oe": 2,
+  "de": 3,
+  "e": 3,
+  "move": 7,
+  "sprint": 11,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "MED"
+  ],
+  "abilities": [
+    {
+      "name": "Field Stabilisation",
+      "text": "After a normal Move: eligible recipient within 3″ removes 1 Suppression and receives the existing temporary defensive bonus; Broken eligible."
+    },
+    {
+      "name": "Independent Care",
+      "text": "Once per round: reroll one failed Medical Assistance die when no other friendly unit is within 2″ of the Medic and recipient.",
+      "frequency": "round"
+    },
+    {
+      "name": "Arctic Endurance",
+      "text": "Once per game: ignore one negative environmental modifier on a medical specialist test.",
+      "frequency": "battle"
+    }
+  ],
+  "sharedAbilities": [
+    "geneva-convention",
+    "medical-team"
+  ],
+  "source": "15 December Medic override"
+}

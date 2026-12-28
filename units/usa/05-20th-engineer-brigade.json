@@ -1,0 +1,42 @@
+{
+  "id": "usa-20th-engineer-brigade",
+  "name": "20th Engineer Brigade",
+  "faction": "usa",
+  "order": 5,
+  "role": "Engineer",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 28,
+  "models": 2,
+  "oe": 2,
+  "de": 3,
+  "e": 3,
+  "move": 5,
+  "sprint": 9,
+  "weapon": {
+    "class": "Personal",
+    "range": 6
+  },
+  "ammo": 6,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "ENG"
+  ],
+  "abilities": [
+    {
+      "name": "Technical Expertise",
+      "text": "+1 die on designated technical interactions."
+    }
+  ],
+  "sharedAbilities": [
+    "engineer-kit"
+  ],
+  "notes": [
+    "Trial 28 pts; baseline 23. Legacy Short 6; proposed Personal label."
+  ],
+  "source": "6 December clarified card; later 2.5 rules override conflicting legacy text"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "south-korea-precision-marksman-team",
+  "name": "Precision Marksman Team",
+  "faction": "south-korea",
+  "order": 8,
+  "role": "Sharpshooter",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 34,
+  "models": 2,
+  "oe": 4,
+  "de": 2,
+  "e": 2,
+  "move": 5,
+  "sprint": 9,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "OBS"
+  ],
+  "abilities": [
+    {
+      "name": "Pinpoint Suppression",
+      "text": "After winning normal ranged attack, target cannot Regroup until end of next activation."
+    }
+  ],
+  "sharedAbilities": [
+    "surprise-activation"
+  ],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

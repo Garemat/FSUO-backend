@@ -1,0 +1,38 @@
+{
+  "id": "sweden-hemvarnet-pathfinder-team",
+  "name": "Hemvärnet Pathfinder Team",
+  "faction": "sweden",
+  "order": 12,
+  "role": "Objective specialist",
+  "command": false,
+  "elite": false,
+  "expansion": true,
+  "points": 18,
+  "models": 2,
+  "oe": 2,
+  "de": 2,
+  "e": 3,
+  "move": 7,
+  "sprint": 11,
+  "weapon": {
+    "class": "Focused",
+    "range": 12
+  },
+  "ammo": 6,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 1,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Coordinated Progress",
+      "text": "Once per round, when benefiting from Combined Secure, this unit may reroll one failed Secure die.",
+      "frequency": "round",
+      "status": "provisional"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "15 December developer profile · provisional",
+  "status": "provisional"
+}

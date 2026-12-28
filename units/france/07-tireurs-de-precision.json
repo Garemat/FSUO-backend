@@ -1,0 +1,37 @@
+{
+  "id": "france-tireurs-de-precision",
+  "name": "Tireurs de Précision",
+  "faction": "france",
+  "order": 7,
+  "role": "Sharpshooter",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 33,
+  "models": 2,
+  "oe": 4,
+  "de": 2,
+  "e": 2,
+  "move": 6,
+  "sprint": 10,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Frag"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "OBS"
+  ],
+  "abilities": [
+    {
+      "name": "Priority Target",
+      "text": "Once per round, designate a visible opposing unit; first other French ranged test against it gains +1 die. Free vertical climb up to 6″.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "surprise-activation"
+  ],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

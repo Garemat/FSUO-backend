@@ -1,0 +1,33 @@
+{
+  "id": "france-equipe-de-liaison",
+  "name": "Équipe de Liaison",
+  "faction": "france",
+  "order": 9,
+  "role": "Support",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 20,
+  "models": 2,
+  "oe": 2,
+  "de": 2,
+  "e": 3,
+  "move": 6,
+  "sprint": 10,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Coordination Tactique",
+      "text": "Once per round, allow one friendly French unit within 6″ to reroll one failed Secure die, provided neither unit is Broken.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "usa-10th-mountain-division",
+  "name": "10th Mountain Division",
+  "faction": "usa",
+  "order": 3,
+  "role": "Infantry",
+  "command": false,
+  "elite": true,
+  "expansion": false,
+  "points": 26,
+  "models": 4,
+  "oe": 4,
+  "de": 3,
+  "e": 3,
+  "move": 6,
+  "sprint": 10,
+  "weapon": {
+    "class": "Focused",
+    "range": 12
+  },
+  "ammo": 6,
+  "grenades": [
+    "Frag"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Focused Engagement",
+      "text": "Reroll one failed legal Ranged Engagement die."
+    },
+    {
+      "name": "Rapid Response",
+      "text": "One eligible Return Fire for 0 RP; spend ammo.",
+      "frequency": "battle"
+    },
+    {
+      "name": "Determination",
+      "text": "Reroll one failed Rally die.",
+      "frequency": "battle",
+      "status": "provisional"
+    },
+    {
+      "name": "Experienced Infantry",
+      "text": "Reroll one failed objective interaction die.",
+      "frequency": "battle",
+      "status": "provisional"
+    }
+  ],
+  "sharedAbilities": [
+    "elite-activation",
+    "rappel"
+  ],
+  "source": "6 December clarified card; later 2.5 rules override conflicting legacy text"
+}

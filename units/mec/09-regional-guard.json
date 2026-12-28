@@ -1,0 +1,63 @@
+{
+  "id": "mec-regional-guard",
+  "name": "Regional Guard",
+  "faction": "mec",
+  "order": 9,
+  "role": "Infantry",
+  "command": false,
+  "elite": true,
+  "expansion": false,
+  "points": 33,
+  "models": 2,
+  "oe": 3,
+  "de": 3,
+  "e": 4,
+  "move": 7,
+  "sprint": 11,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Territorial Pressure",
+      "text": "One opposing miniature within 8″ and existing tabletop visibility: −1 die on its next Secure test.",
+      "frequency": "round"
+    },
+    {
+      "name": "Command Disruption",
+      "text": "Opponent loses 1 available CO.",
+      "frequency": "battle"
+    },
+    {
+      "name": "Contested Authority",
+      "text": "Cancel one opposing bonus die on a Secure test.",
+      "frequency": "battle"
+    },
+    {
+      "name": "Defiant Commitment",
+      "text": "Reroll one failed Secure die.",
+      "frequency": "round"
+    },
+    {
+      "name": "Territorial Resolve",
+      "text": "Reroll one failed Rally die.",
+      "frequency": "battle"
+    },
+    {
+      "name": "Regional Authority",
+      "text": "Recover one spent CO.",
+      "frequency": "battle"
+    }
+  ],
+  "sharedAbilities": [
+    "elite-activation",
+    "rappel"
+  ],
+  "notes": [
+    "Debuffs expire at round end; no equivalent stacking; minimum 1D6.",
+    "Grenade type is still pending in the 2.5 rulebook."
+  ],
+  "source": "6 December clarified card"
+}

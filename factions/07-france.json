@@ -1,0 +1,31 @@
+{
+  "id": "france",
+  "name": "France",
+  "code": "FRA",
+  "order": 7,
+  "status": "established",
+  "title": "The Republic Endures",
+  "quote": "Our destiny cannot be decided elsewhere.",
+  "identity": "Initiative, flexibility and adaptability.",
+  "history": [
+    "France was initially an influential participant in the Global Stability Initiative, believing that international cooperation could prevent widespread economic collapse.",
+    "However, disagreements over national sovereignty and political independence increasingly placed Paris at odds with Washington.",
+    "In 2034, France proposed an alternative framework granting greater autonomy to participating nations.",
+    "Its proposals failed to secure sufficient international support.",
+    "France subsequently withdrew from several key agreements and began establishing independent European partnerships.",
+    "By 2038, the Republic remains committed to preserving its influence and rebuilding international cooperation on different terms.",
+    "Its leadership believes that the mistakes of the past must not be repeated through renewed dependence on a single global authority.",
+    "France seeks a future in which cooperation does not require submission.",
+    "The Republic remains. Its future remains its own."
+  ],
+  "armyPassive": null,
+  "synergy": {
+    "name": "Flexible Command",
+    "units": [
+      "france-equipe-de-liaison",
+      "france-groupe-de-commandement"
+    ],
+    "text": "Exchange unused issued Order for eligible Order without additional CO. Once per round; both in play and Steady or Shaken; return original unused; no extra Orders.",
+    "status": "provisional"
+  }
+}

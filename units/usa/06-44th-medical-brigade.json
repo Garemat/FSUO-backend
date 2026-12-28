@@ -1,0 +1,53 @@
+{
+  "id": "usa-44th-medical-brigade",
+  "name": "44th Medical Brigade",
+  "faction": "usa",
+  "order": 6,
+  "role": "Medic",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 21,
+  "models": 2,
+  "oe": 2,
+  "de": 3,
+  "e": 2,
+  "move": 7,
+  "sprint": 11,
+  "weapon": {
+    "class": "Personal",
+    "range": 6
+  },
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "MED"
+  ],
+  "abilities": [
+    {
+      "name": "Combat Lifesavers",
+      "text": "Once per round: existing extra 1 Suppression removal for an eligible recipient within 3″, including Broken.",
+      "frequency": "round"
+    },
+    {
+      "name": "Battlefield Treatment",
+      "text": "Once per round: remove 1 additional Suppression during eligible Medical Assistance, including Broken recipients.",
+      "frequency": "round"
+    },
+    {
+      "name": "Protected by the Team",
+      "text": "Retain existing profile-specific protective passive unchanged."
+    }
+  ],
+  "sharedAbilities": [
+    "geneva-convention",
+    "medical-team"
+  ],
+  "notes": [
+    "Legacy Short 6; proposed Personal label."
+  ],
+  "source": "6 December clarified card; later 2.5 rules override conflicting legacy text"
+}

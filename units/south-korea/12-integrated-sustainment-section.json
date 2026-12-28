@@ -1,0 +1,39 @@
+{
+  "id": "south-korea-integrated-sustainment-section",
+  "name": "Integrated Sustainment Section",
+  "faction": "south-korea",
+  "order": 12,
+  "role": "Logistics specialist",
+  "command": false,
+  "elite": false,
+  "expansion": true,
+  "points": 16,
+  "models": 2,
+  "oe": 2,
+  "de": 2,
+  "e": 2,
+  "move": 7,
+  "sprint": 11,
+  "weapon": {
+    "class": "Personal",
+    "range": 6
+  },
+  "ammo": 6,
+  "supply": 6,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 1,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Digital Inventory",
+      "text": "Once per battle, recover one previously spent supply token and return it to the unit’s available supply stock.",
+      "frequency": "battle",
+      "status": "provisional"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "15 December developer profile · provisional",
+  "status": "provisional"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "armour-piercing-rounds",
+  "name": "Armour Piercing Rounds",
+  "order": 26,
+  "points": 7,
+  "text": "First Ranged Engagement each round: −1 opposing DE die; minimum 1D6. One ammunition upgrade per unit.",
+  "status": "provisional",
+  "group": "ammunition"
+}

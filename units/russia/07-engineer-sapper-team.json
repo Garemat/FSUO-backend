@@ -1,0 +1,36 @@
+{
+  "id": "russia-engineer-sapper-team",
+  "name": "Engineer-Sapper Team",
+  "faction": "russia",
+  "order": 7,
+  "role": "Engineer",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 24,
+  "models": 2,
+  "oe": 2,
+  "de": 3,
+  "e": 3,
+  "move": 5,
+  "sprint": 9,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [],
+  "abilities": [
+    {
+      "name": "Rubble Specialist",
+      "text": "Once per round this unit may ignore the difficult-terrain Move penalty on its own normal Move. Existing universal engineer and demolition rules remain.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "engineer-kit"
+  ],
+  "source": "Russia/UK revised unit cards · provisional",
+  "status": "provisional"
+}

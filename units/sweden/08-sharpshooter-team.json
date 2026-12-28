@@ -1,0 +1,37 @@
+{
+  "id": "sweden-sharpshooter-team",
+  "name": "Sharpshooter Team",
+  "faction": "sweden",
+  "order": 8,
+  "role": "Sharpshooter",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 31,
+  "models": 2,
+  "oe": 4,
+  "de": 2,
+  "e": 2,
+  "move": 6,
+  "sprint": 10,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "OBS"
+  ],
+  "abilities": [
+    {
+      "name": "Pinpoint Disruption",
+      "text": "After winning a normal ranged test, the target rolls one fewer die on its next Rally.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "surprise-activation"
+  ],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

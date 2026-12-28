@@ -1,0 +1,37 @@
+{
+  "id": "south-korea-command-and-control-element",
+  "name": "Command and Control Element",
+  "faction": "south-korea",
+  "order": 1,
+  "role": "Command",
+  "command": true,
+  "elite": false,
+  "expansion": false,
+  "points": 22,
+  "models": 2,
+  "oe": 3,
+  "de": 3,
+  "e": 3,
+  "move": 5,
+  "sprint": 9,
+  "weapon": null,
+  "ammo": null,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "CMD"
+  ],
+  "abilities": [
+    {
+      "name": "Signal Tax",
+      "text": "Once per round visible enemy Command within 18″; next Order costs recipient +1 CP.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [
+    "command-presence"
+  ],
+  "source": "Edition 2.4 original faction cards / dossier; current 2.5 overrides apply"
+}

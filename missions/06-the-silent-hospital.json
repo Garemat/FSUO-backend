@@ -1,0 +1,30 @@
+{
+  "id": "the-silent-hospital",
+  "number": 6,
+  "name": "The Silent Hospital",
+  "subtitle": "Medical evacuation",
+  "brief": "A damaged hospital stands empty after an emergency evacuation. Essential supplies remain in three disconnected buildings.",
+  "layout": "diagonal-sw-ne",
+  "objectives": {
+    "A": "Ambulance Bay",
+    "B": "Medical Stores",
+    "C": "Evacuation Point"
+  },
+  "prioritySectors": [
+    "Q2",
+    "Q3"
+  ],
+  "scenarioRule": "Once per round, a player controlling B may give one friendly unit within 3 inches +1 die on a Rally test.",
+  "scenarioRuleStatus": "provisional",
+  "tasks": [
+    {
+      "role": "MED",
+      "objective": "C"
+    },
+    {
+      "role": "ENG",
+      "objective": "B"
+    }
+  ],
+  "tasksStatus": "provisional"
+}

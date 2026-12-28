@@ -1,0 +1,8 @@
+{
+  "id": "advanced-trauma-kit",
+  "name": "Advanced Trauma Kit",
+  "order": 16,
+  "points": 5,
+  "text": "Successful Medical Assistance removes one extra Suppression",
+  "status": "provisional"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "mec-heavy-weapons-support",
+  "name": "Heavy Weapons Support",
+  "faction": "mec",
+  "order": 4,
+  "role": "Heavy support",
+  "command": false,
+  "elite": false,
+  "expansion": false,
+  "points": 26,
+  "models": 2,
+  "oe": 3,
+  "de": 3,
+  "e": 2,
+  "move": 6,
+  "sprint": 10,
+  "weapon": {
+    "class": "Heavy / Support",
+    "range": 18
+  },
+  "ammo": 5,
+  "grenades": [
+    "Smoke"
+  ],
+  "slots": 2,
+  "missionRoles": [
+    "SUP"
+  ],
+  "abilities": [
+    {
+      "name": "Suppressive Fire",
+      "text": "+1 die on normal ranged test; if won, +1 Suppression. Max one per force."
+    },
+    {
+      "name": "Entrenched Support",
+      "text": "If stationary during activation and in cover, +1 defensive die against first opposing normal ranged test before next activation; cap applies.",
+      "frequency": "round"
+    }
+  ],
+  "sharedAbilities": [],
+  "source": "6 December clarified card; later 2.5 rules override conflicting legacy text"
+}
